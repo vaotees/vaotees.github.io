@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacidade · Tem Remédio DF</title>
+<meta name="description" content="O que o Tem Remédio DF guarda, o que ele conta e como desligar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  /* Cores do app (apps/mobile/src/tema/cores.ts). */
+  :root {
+    --fundo: #F2F5F9;
+    --cartao: #FFFFFF;
+    --texto: #0E1B2B;
+    --secundario: #44536A;
+    --primaria: #0B5FA5;
+    --borda: #D5DEE8;
+    --faixa: linear-gradient(135deg, #0A2E57, #0B5FA5 60%, #0A6382);
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fundo: #0F1115;
+      --cartao: #1A1E25;
+      --texto: #EEF3F8;
+      --secundario: #B4C0CE;
+      --primaria: #6CB4F5;
+      --borda: #2C3440;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--fundo);
+    color: var(--texto);
+    font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+    font-size: 20px;
+    line-height: 1.55;
+  }
+  header {
+    background: var(--faixa);
+    color: #FFFFFF;
+    padding: 40px 16px 72px;
+  }
+  header > div, main { max-width: 720px; margin: 0 auto; }
+  header p { margin: 4px 0 0; color: #D6E6F5; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 0; font-weight: 800; }
+  main { padding: 0 16px 48px; margin-top: -48px; }
+  section {
+    background: var(--cartao);
+    border: 1px solid var(--borda);
+    border-radius: 20px;
+    padding: 20px 22px;
+    margin-bottom: 16px;
+  }
+  h2 { font-size: 24px; margin: 0 0 8px; font-weight: 800; }
+  p, li { margin: 8px 0; }
+  ul { padding-left: 24px; margin: 8px 0; }
+  a { color: var(--primaria); font-weight: 700; }
+  .secundario { color: var(--secundario); }
+  strong { font-weight: 800; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Privacidade</h1>
+    <p>Tem Remédio DF · atualizada em 11 de dezembro de 2026</p>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>Em resumo</h2>
+    <ul>
+      <li><strong>Sem senha e sem cadastro.</strong> Para usar o app, você não informa nome, e-mail, telefone nem CPF.</li>
+      <li><strong>Sua lista de remédios, sua localização e sua região ficam só no seu celular.</strong></li>
+      <li>O app conta quantas vezes é aberto e quais botões são tocados, sem saber quem é você. <strong>Nunca os remédios que você busca ou guarda, nem onde você está.</strong></li>
+      <li>Para o app não contar nada, escolha <strong>“Não contar”</strong> no Perfil.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>O que fica só no seu celular</h2>
+    <ul>
+      <li>Os remédios guardados em “Meus remédios”.</li>
+      <li>Os números de telefone que você guarda num posto.</li>
+      <li>O nome que você escreve no Perfil (só para o “Bom dia”), o tamanho da letra e as cores.</li>
+      <li>A região que você escolhe.</li>
+      <li>A localização do celular: o app usa na hora, para pôr os postos do mais perto para o mais longe, e não guarda nem envia.</li>
+    </ul>
+    <p class="secundario">Na versão web, esses dados ficam no navegador deste aparelho.</p>
+  </section>
+
+  <section>
+    <h2>Os dados do estoque</h2>
+    <p>O app baixa os dados públicos do estoque das farmácias das UBSs, publicados pela Secretaria de Saúde do DF, deste mesmo site (GitHub Pages). Como em qualquer site, o GitHub recebe o endereço de internet (IP) de quem baixa os arquivos. Veja a <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">declaração de privacidade do GitHub</a>.</p>
+  </section>
+
+  <section>
+    <h2>O que o app conta</h2>
+    <p>Para saber se o app ajuda e o que melhorar, ele conta:</p>
+    <ul>
+      <li>quando o app é aberto, com o tamanho da letra e as cores escolhidas;</li>
+      <li>se a busca achou algum remédio e se a pessoa escolheu um resultado (sem o que foi escrito);</li>
+      <li>se algum posto tem o remédio procurado (sem dizer qual remédio);</li>
+      <li>quando a pessoa abre um posto e toca em Como chegar, Ligar ou WhatsApp (sem dizer qual posto);</li>
+      <li>quantos remédios a lista tem quando a pessoa guarda ou tira um (sem dizer quais);</li>
+      <li>quando a Ajuda é aberta e quando o celular não consegue baixar os dados novos.</li>
+    </ul>
+    <p>Junto vão o sistema do celular (Android, iPhone ou web), a versão do app, a data e a hora, e um <strong>código aleatório</strong> criado no celular na primeira vez. O código não tem nada seu: serve só para contar quantos celulares usam o app e quantos voltam depois.</p>
+    <p><strong>Nunca vão:</strong> o nome ou o código de remédio, a localização, a região, o que você escreve, nome, e-mail ou telefone.</p>
+  </section>
+
+  <section>
+    <h2>Onde ficam as estatísticas</h2>
+    <p>No <a href="https://posthog.com/privacy">PostHog</a>, um serviço de estatísticas com servidores na União Europeia (a lei de proteção de dados de lá, a GDPR, é parecida com a LGPD). O endereço de internet (IP) do celular é descartado e o app pede para não calcular cidade nem país.</p>
+    <p>As estatísticas ficam guardadas por até 1 ano e depois são apagadas.</p>
+    <p class="secundario">Por que pode: o interesse legítimo de entender o uso e melhorar o app (LGPD, art. 7º, IX), com a opção de recusar a qualquer momento.</p>
+  </section>
+
+  <section>
+    <h2>Como desligar</h2>
+    <p>No app, abra o <strong>Perfil</strong> e escolha <strong>“Não contar”</strong>. Na hora, o app para de contar e apaga o código deste celular. Se você escolher “Pode contar” de novo, nasce um código novo, sem ligação com o antigo.</p>
+  </section>
+
+  <section>
+    <h2>O que o app nunca faz</h2>
+    <ul>
+      <li>Não vende nem repassa dados.</li>
+      <li>Não mostra anúncios e não usa o identificador de publicidade do celular.</li>
+      <li>Não manda a sua lista de remédios para lugar nenhum.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Mapa e outros apps</h2>
+    <p>O mapa que aparece dentro do app é o do próprio celular (da Apple no iPhone, do Google no Android): para desenhar o mapa, a Apple ou o Google recebe a área que está na tela.</p>
+    <p>Como chegar abre o app de mapas que você escolher; Ligar abre o telefone; WhatsApp abre o WhatsApp com a mensagem pronta; “Ver a lista oficial” abre o site da Secretaria de Saúde do DF. A partir daí valem as regras de privacidade de cada um.</p>
+  </section>
+
+  <section>
+    <h2>Seus direitos e contato</h2>
+    <p>A LGPD garante, entre outros, saber o que é tratado, corrigir e pedir que seja apagado (art. 18). Como o código das estatísticas não tem seu nome, só dá para achar os registros de um celular pelo código dele; o “Não contar” apaga o código e o app não envia mais nada.</p>
+    <p>Responsável: EM Soluções Digitais. Contato: pelo site <a href="https://emsolucoesdigitais.com.br">emsolucoesdigitais.com.br</a>.</p>
+  </section>
+
+  <section>
+    <h2>Mudanças</h2>
+    <p>Quando esta página mudar, a data no alto muda junto. Mudança importante, como guardar a lista de remédios numa conta, só acontece com aviso no app e com a sua escolha.</p>
+  </section>
+</main>
+</body>
+</html>

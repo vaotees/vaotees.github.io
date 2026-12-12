@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR">
+  <!--
+    Página da versão web. É o modelo do Expo (@expo/cli/static/template/index.html) com o aviso "O app não abriu".
+    Na exportação, o Expo põe o título, as cores e, no fim do corpo, os arquivos do app (_expo/static/js/web/*.js).
+    Não escreva aqui a marcação que fecha o corpo ou a cabeça da página: o Expo encaixa tudo na primeira que achar.
+  -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Tem Remédio DF</title>
+    <!-- Ajuste do react-native-web: a página ocupa a altura toda e quem rola são as telas. -->
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        overflow: hidden;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+    <!-- Cores de src/tema/cores.ts: aqui o app ainda não carregou (o teste confere). -->
+    <style>
+      #nao-abriu {
+        position: fixed;
+        inset: 0;
+        z-index: 1;
+        overflow: auto;
+        padding: 48px 24px;
+        background: #f2f5f9;
+        color: #0e1b2b;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        font-size: 20px;
+        line-height: 1.5;
+        text-align: center;
+      }
+      #nao-abriu[hidden] {
+        display: none;
+      }
+      #nao-abriu h1 {
+        margin: 0 0 12px;
+        font-size: 28px;
+        line-height: 1.3;
+      }
+      #nao-abriu p {
+        max-width: 480px;
+        margin: 0 auto 28px;
+      }
+      #nao-abriu button {
+        min-height: 56px;
+        padding: 12px 32px;
+        border: 0;
+        border-radius: 14px;
+        background: #0b5fa5;
+        color: #ffffff;
+        font: inherit;
+        font-weight: 700;
+        cursor: pointer;
+      }
+    </style>
+    <script id="recarregar">
+      // Cada publicação do site troca os arquivos do app, e o navegador pode guardar esta página por uns
+      // minutos: a página antiga pede um arquivo que não existe mais, e a tela ficaria em branco. Recarregar
+      // traz a página nova. Só uma vez, para nunca ficar recarregando sem parar; depois, aparece o aviso.
+      (function () {
+        var CHAVE = "recarregou-em";
+        var ESPERA = 60 * 1000;
+        var tratado = false;
+
+        function podeRecarregar() {
+          if (navigator.onLine === false) return false;
+          try {
+            var agora = Date.now();
+            var ultima = Number(sessionStorage.getItem(CHAVE));
+            sessionStorage.setItem(CHAVE, String(agora));
+            return agora - ultima > ESPERA;
+          } catch (erro) {
+            // Sem onde anotar que já recarregou, não dá para saber se está em laço.
+            return false;
+          }
+        }
+
+        // O erro de um arquivo não sobe até a janela: só chega aqui na captura (o "true").
+        window.addEventListener(
+          "error",
+          function (evento) {
+            var alvo = evento.target;
+            if (tratado || !alvo || alvo.tagName !== "SCRIPT" || alvo.src.indexOf("/_expo/static/js/") < 0) return;
+            tratado = true;
+            if (podeRecarregar()) location.reload();
+            else document.getElementById("nao-abriu").hidden = false;
+          },
+          true,
+        );
+      })();
+    </script>
+  <meta name="theme-color" content="#0B5FA5">
+<meta name="description" content="Em qual farmácia de UBS do DF tem o seu remédio hoje. Dados públicos da SES-DF.">
+<link rel="icon" href="/tem-remedio-df/app/favicon.ico"/></head>
+
+  <body>
+    <noscript>Para usar o Tem Remédio DF, ligue o JavaScript do navegador.</noscript>
+    <div id="nao-abriu" role="alert" hidden>
+      <h1>O app não abriu</h1>
+      <p>Toque no botão para abrir de novo. Se não der certo, confira se a internet está funcionando.</p>
+      <button type="button" onclick="location.reload()">Abrir de novo</button>
+    </div>
+    <div id="root"></div>
+  <script src="/tem-remedio-df/app/_expo/static/js/web/entry-1b8cb388fa6a9ae50ec4d5854f80793b.js" defer></script>
+</body>
+</html>

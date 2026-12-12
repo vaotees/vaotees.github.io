@@ -1,0 +1,2596 @@
+{
+ "versao": 1,
+ "listaDe": "2026-12-08",
+ "farmacias": [
+  {
+   "cnpj": "10520119000149",
+   "nome": "DROGARIA LUARA",
+   "endereco": "QUADRA 13 CONJUNTO D LOTE 23A LOJA 01",
+   "ra": "Arapoanga",
+   "cep": "73368386",
+   "telefone": null,
+   "lat": -15.638739,
+   "lng": -47.64621
+  },
+  {
+   "cnpj": "00447821007000",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHA CONJUNTO 1 CHACARA 60",
+   "ra": "Arniqueira",
+   "cep": "71993205",
+   "telefone": null,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "01276256000865",
+   "nome": "DROGAFUJI",
+   "endereco": "QUADRA 04 NORTE LOTE 25 LOJAS 01/02",
+   "ra": "Brazlândia",
+   "cep": "72710040",
+   "telefone": null,
+   "lat": -15.681,
+   "lng": -48.193967
+  },
+  {
+   "cnpj": "01276256002647",
+   "nome": "DROGAFUJI",
+   "endereco": "SAO JOSE EQ 35/36 BLOCO E LOTE 01",
+   "ra": "Brazlândia",
+   "cep": "72735515",
+   "telefone": "(61) 3391-5556",
+   "lat": -15.663007,
+   "lng": -48.195145
+  },
+  {
+   "cnpj": "38044798000146",
+   "nome": "DROGARIA CARLINHOS",
+   "endereco": "QUADRA 2 LOTE 14 LOJA 01",
+   "ra": "Brazlândia",
+   "cep": "72725200",
+   "telefone": "(61) 3391-1116",
+   "lat": -15.672871,
+   "lng": -48.201236
+  },
+  {
+   "cnpj": "00447821002629",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QN QUADRA 4 LOTE 33 E 35 LOJA 02",
+   "ra": "Brazlândia",
+   "cep": "72710040",
+   "telefone": null,
+   "lat": -15.68143,
+   "lng": -48.193822
+  },
+  {
+   "cnpj": "37102605000101",
+   "nome": "DROGARIA POLIDROGAS",
+   "endereco": "QR 2 MODULO 3 MODULO INTERNO LOJA 01",
+   "ra": "Candangolândia",
+   "cep": "71725213",
+   "telefone": null,
+   "lat": -15.851301,
+   "lng": -47.951023
+  },
+  {
+   "cnpj": "11985729000180",
+   "nome": "DROGA VIDA",
+   "endereco": "QNO 02 CONJUNTO A LOTE 06 LOJA 01",
+   "ra": "Ceilândia",
+   "cep": "72250201",
+   "telefone": null,
+   "lat": -15.797375,
+   "lng": -48.119943
+  },
+  {
+   "cnpj": "00061325000184",
+   "nome": "DROGAFUJI",
+   "endereco": "EQNO 11/13 BLOCO F LOTE 5",
+   "ra": "Ceilândia",
+   "cep": "72255516",
+   "telefone": null,
+   "lat": -15.792716,
+   "lng": -48.127504
+  },
+  {
+   "cnpj": "01276256000946",
+   "nome": "DROGAFUJI",
+   "endereco": "QNN 1 CONJUNTO D LOTE 02 LOJA 02",
+   "ra": "Ceilândia",
+   "cep": "72225014",
+   "telefone": null,
+   "lat": -15.818987,
+   "lng": -48.110836
+  },
+  {
+   "cnpj": "10891495000140",
+   "nome": "DROGARIA FÁTIMA",
+   "endereco": "CNR 01 CONJUNTO B LOTE 01 LOJA 02",
+   "ra": "Ceilândia",
+   "cep": "72275156",
+   "telefone": "(61) 3374-3278",
+   "lat": -15.808586,
+   "lng": -48.152437
+  },
+  {
+   "cnpj": "07351986000193",
+   "nome": "DROGARIA FÁTIMA",
+   "endereco": "QNN 18 CONJUNTO H LOTE 03",
+   "ra": "Ceilândia",
+   "cep": "72220188",
+   "telefone": "(61) 3443-1312",
+   "lat": -15.82511,
+   "lng": -48.11847
+  },
+  {
+   "cnpj": "15426586000128",
+   "nome": "DROGARIA GENÉRICA",
+   "endereco": "QNO 19 CONJUNTO A 03",
+   "ra": "Ceilândia",
+   "cep": "72261061",
+   "telefone": "(61) 3373-9895",
+   "lat": -15.793717,
+   "lng": -48.138331
+  },
+  {
+   "cnpj": "09519155000103",
+   "nome": "DROGARIA GENÉRICA SHALOM",
+   "endereco": "QNQ 02 CONJ 01 LOTE 17 LOJA 02",
+   "ra": "Ceilândia",
+   "cep": "72270201",
+   "telefone": "(61) 3374-3065",
+   "lat": -15.806442,
+   "lng": -48.140589
+  },
+  {
+   "cnpj": "00547992000171",
+   "nome": "DROGARIA JUNQUEIRA",
+   "endereco": "EQNN 22/24 BL A LT 01",
+   "ra": "Ceilândia",
+   "cep": "72220571",
+   "telefone": null,
+   "lat": -15.834683,
+   "lng": -48.10693
+  },
+  {
+   "cnpj": "00615963000108",
+   "nome": "DROGARIA LUX",
+   "endereco": "QNM 18 CJ A LT 52 LOJA 04",
+   "ra": "Ceilândia",
+   "cep": "72210181",
+   "telefone": null,
+   "lat": -15.81444,
+   "lng": -48.102332
+  },
+  {
+   "cnpj": "08606173000160",
+   "nome": "DROGARIA MAIS SOCIAL",
+   "endereco": "QNP 09 CONJUNTO U LOTE 50 LOJA 02",
+   "ra": "Ceilândia",
+   "cep": "72240800",
+   "telefone": "(61) 3371-2526",
+   "lat": -15.815238,
+   "lng": -48.127743
+  },
+  {
+   "cnpj": "08273933000164",
+   "nome": "DROGARIA MESSIAS",
+   "endereco": "EQNP 26/30 BLOCO G LOTE 01/02/03/04/05/06 LOJA 03/04",
+   "ra": "Ceilândia",
+   "cep": "72235547",
+   "telefone": null,
+   "lat": -15.843747,
+   "lng": -48.119261
+  },
+  {
+   "cnpj": "08338580000133",
+   "nome": "DROGARIA PARACATU",
+   "endereco": "EQNP 30/34 BLOCO B LOJAS 01/02",
+   "ra": "Ceilândia",
+   "cep": "72236502",
+   "telefone": "(61) 3351-8377",
+   "lat": -15.849885,
+   "lng": -48.1188
+  },
+  {
+   "cnpj": "24907925000189",
+   "nome": "DROGARIA PRO VIDA",
+   "endereco": "EQNO 13/15 BL D LT 06 LJ",
+   "ra": "Ceilândia",
+   "cep": "72255524",
+   "telefone": null,
+   "lat": -15.787842,
+   "lng": -48.129277
+  },
+  {
+   "cnpj": "24907925000340",
+   "nome": "DROGARIA PROVIDA",
+   "endereco": "SETOR O EQNO 9/11 BL D LT 6",
+   "ra": "Ceilândia",
+   "cep": "72252504",
+   "telefone": null,
+   "lat": -15.798182,
+   "lng": -48.125307
+  },
+  {
+   "cnpj": "00447821006705",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QNM 12 VIA NM 12A LT 24 LOJA 01",
+   "ra": "Ceilândia",
+   "cep": "72210120",
+   "telefone": null,
+   "lat": -15.813467,
+   "lng": -48.103938
+  },
+  {
+   "cnpj": "00447821008236",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QNM 18 CONJUNTO B LOTE 02",
+   "ra": "Ceilândia",
+   "cep": "72210182",
+   "telefone": null,
+   "lat": -15.814186,
+   "lng": -48.102025
+  },
+  {
+   "cnpj": "00447821002700",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QNM 33 LOTE E",
+   "ra": "Ceilândia",
+   "cep": "72215335",
+   "telefone": null,
+   "lat": -15.832164,
+   "lng": -48.089934
+  },
+  {
+   "cnpj": "00447821007345",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QNN 1 CONJUNTO D LOTE 03",
+   "ra": "Ceilândia",
+   "cep": "72225014",
+   "telefone": "(61) 3118-7944",
+   "lat": -15.818987,
+   "lng": -48.110836
+  },
+  {
+   "cnpj": "15343923000113",
+   "nome": "DROGARIA SANTOS",
+   "endereco": "EQNP 7/11 BLOCO E (COMERCIO) LOTE 03 LOJA 01",
+   "ra": "Ceilândia",
+   "cep": "72240545",
+   "telefone": "(61) 3585-0907",
+   "lat": -15.818543,
+   "lng": -48.129748
+  },
+  {
+   "cnpj": "13505274000184",
+   "nome": "DROGARIA SAÚDE E VIDA",
+   "endereco": "EQNP 30/34 BLOCO F LOTE 03 LOJA 03",
+   "ra": "Ceilândia",
+   "cep": "72236506",
+   "telefone": null,
+   "lat": -15.848006,
+   "lng": -48.116014
+  },
+  {
+   "cnpj": "07767624000188",
+   "nome": "DROGARIA SOCIAL",
+   "endereco": "QNP 25 CONJUNTO A LOTE 16 LOJA 02",
+   "ra": "Ceilândia",
+   "cep": "72242101",
+   "telefone": "(61) 3585-3846",
+   "lat": -15.807508,
+   "lng": -48.141723
+  },
+  {
+   "cnpj": "01619493000105",
+   "nome": "DROGARIA STILO",
+   "endereco": "QNM 02 CJ E LT 04 LOJA 02A",
+   "ra": "Ceilândia",
+   "cep": "72210020",
+   "telefone": null,
+   "lat": -15.816071,
+   "lng": -48.10618
+  },
+  {
+   "cnpj": "17409785000153",
+   "nome": "DROGARIA UNIÃO PHARMA",
+   "endereco": "EQNP 32/36 BL G LT 1 A 6 LOJA 02 E 03",
+   "ra": "Ceilândia",
+   "cep": "72236537",
+   "telefone": "(61) 3046-5050",
+   "lat": -15.850846,
+   "lng": -48.119304
+  },
+  {
+   "cnpj": "32906422000117",
+   "nome": "DROGASER",
+   "endereco": "EQNN 5/7 BLOCO A (COMERCIO) LOTE 06",
+   "ra": "Ceilândia",
+   "cep": "72225541",
+   "telefone": "(61) 3371-3585",
+   "lat": -15.807087,
+   "lng": -48.115895
+  },
+  {
+   "cnpj": "61585865043470",
+   "nome": "DROGASIL",
+   "endereco": "QNN 01 CONJ C LOTE 03",
+   "ra": "Ceilândia",
+   "cep": "72225013",
+   "telefone": null,
+   "lat": -15.81872,
+   "lng": -48.110328
+  },
+  {
+   "cnpj": "33521022000156",
+   "nome": "ULTRA POPULAR",
+   "endereco": "QNM 17 CJ H LT 44 LJ",
+   "ra": "Ceilândia",
+   "cep": "72215178",
+   "telefone": "(61) 3965-3900",
+   "lat": -15.816115,
+   "lng": -48.097227
+  },
+  {
+   "cnpj": "07773909000121",
+   "nome": "DROGAFORTE",
+   "endereco": "SHCE/S 603 BLOCO C LOJA 34",
+   "ra": "Cruzeiro",
+   "cep": "70655633",
+   "telefone": "(61) 3386-0901",
+   "lat": -15.797857,
+   "lng": -47.940689
+  },
+  {
+   "cnpj": "00372383000129",
+   "nome": "DROGARIA BRASIL",
+   "endereco": "SHCE/S QUADRA 303 CL BLOCO C LOJA 03 04 05 E 06",
+   "ra": "Cruzeiro",
+   "cep": "70650333",
+   "telefone": "(61) 3361-0209",
+   "lat": -15.798785,
+   "lng": -47.943064
+  },
+  {
+   "cnpj": "00372383001010",
+   "nome": "DROGARIA BRASIL",
+   "endereco": "SHCES QUADRA 1501 BLOCO I LOJA 07 E 65",
+   "ra": "Cruzeiro",
+   "cep": "70658519",
+   "telefone": null,
+   "lat": -15.79855,
+   "lng": -47.935442
+  },
+  {
+   "cnpj": "00372383000986",
+   "nome": "DROGARIA BRASIL",
+   "endereco": "SRE/SUL CL BLOCO C LOJA 03 E 05",
+   "ra": "Cruzeiro",
+   "cep": "70640630",
+   "telefone": null,
+   "lat": -15.78165,
+   "lng": -47.938165
+  },
+  {
+   "cnpj": "04303916000171",
+   "nome": "DROGARIA DO JUNIOR",
+   "endereco": "SRE/S CL BLOCO A LOJAS 45, 49, 53 E 57",
+   "ra": "Cruzeiro",
+   "cep": "70640515",
+   "telefone": "(61) 3562-9800",
+   "lat": -15.788388,
+   "lng": -47.940836
+  },
+  {
+   "cnpj": "00368589000185",
+   "nome": "ATACADÃO DROGARIA SÃO RAFAEL",
+   "endereco": "QUADRA 09 LOTE 01 SETOR OESTE",
+   "ra": "Gama",
+   "cep": "72425090",
+   "telefone": "(61) 3385-2070",
+   "lat": -16.009691,
+   "lng": -48.071289
+  },
+  {
+   "cnpj": "08998355000123",
+   "nome": "DROGA LIDER",
+   "endereco": "EQ 13/15 LOTE 03/06 BLOCO C LOJA 03/04",
+   "ra": "Gama",
+   "cep": "72410730",
+   "telefone": "(61) 3384-1742",
+   "lat": -16.038504,
+   "lng": -48.0614
+  },
+  {
+   "cnpj": "01260392000190",
+   "nome": "DROGARIA DOUGLAS",
+   "endereco": "QUADRA 09 LOTE 10 LOJA 01 SETOR LESTE COMERCIAL",
+   "ra": "Gama",
+   "cep": "72450090",
+   "telefone": null,
+   "lat": -16.010672,
+   "lng": -48.052409
+  },
+  {
+   "cnpj": "17266929000160",
+   "nome": "DROGARIA FAMILIA",
+   "endereco": "QUADRA 6 LOTE 05 LOJA 01",
+   "ra": "Gama",
+   "cep": "72425060",
+   "telefone": "(61) 3384-8787",
+   "lat": -16.008601,
+   "lng": -48.07101
+  },
+  {
+   "cnpj": "07060632000190",
+   "nome": "DROGARIA FAMILIA REDE DA ECONOMIA",
+   "endereco": "QUADRA 01 CONJUNTO G LOTE 25 LOJA 02",
+   "ra": "Gama",
+   "cep": "72410107",
+   "telefone": null,
+   "lat": -16.025744,
+   "lng": -48.069704
+  },
+  {
+   "cnpj": "06910233000108",
+   "nome": "DROGARIA FARMAC POPULAR",
+   "endereco": "QDA 02 LOTE 02 LOJA C SETOR SUL",
+   "ra": "Gama",
+   "cep": "72415100",
+   "telefone": null,
+   "lat": -16.025269,
+   "lng": -48.073784
+  },
+  {
+   "cnpj": "15142864000115",
+   "nome": "DROGARIA MARCOSFARMA",
+   "endereco": "SETOR OESTE Q 18 LT 14 LOJA 02 SETOR OESTE COMERCIAL",
+   "ra": "Gama",
+   "cep": "72420180",
+   "telefone": null,
+   "lat": -16.007465,
+   "lng": -48.081402
+  },
+  {
+   "cnpj": "00447821003196",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "INDUSTRIAL 01 LOTE 20",
+   "ra": "Gama",
+   "cep": "72445000",
+   "telefone": null,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "00447821010303",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QUADRA 1 CONJUNTO G LOTE 23",
+   "ra": "Gama",
+   "cep": "72410107",
+   "telefone": null,
+   "lat": -16.025744,
+   "lng": -48.069704
+  },
+  {
+   "cnpj": "19393972000111",
+   "nome": "DROGARIA SANTA MARIA",
+   "endereco": "QUADRA 1 CONJUNTO H 219 LOJA 02",
+   "ra": "Gama",
+   "cep": "72430108",
+   "telefone": "(61) 3525-0000",
+   "lat": -16.01142,
+   "lng": -48.067103
+  },
+  {
+   "cnpj": "61585865043985",
+   "nome": "DROGASIL",
+   "endereco": "QUADRA 55 LOTE 09 LOJA 16 E 17",
+   "ra": "Gama",
+   "cep": "72405550",
+   "telefone": null,
+   "lat": -16.016638,
+   "lng": -48.063407
+  },
+  {
+   "cnpj": "72632136000125",
+   "nome": "MR DROGARIA",
+   "endereco": "QUADRA 39 LOTE 23",
+   "ra": "Gama",
+   "cep": "72405390",
+   "telefone": "(61) 3384-7533",
+   "lat": -16.025513,
+   "lng": -48.06619
+  },
+  {
+   "cnpj": "61585865042237",
+   "nome": "RAIA DROGASIL",
+   "endereco": "SETOR SUL RESIDENCIAL QUADRA 01 CONJ G LOTE 15",
+   "ra": "Gama",
+   "cep": "72410107",
+   "telefone": "(61) 3274-2348",
+   "lat": -16.025744,
+   "lng": -48.069704
+  },
+  {
+   "cnpj": "00477265000185",
+   "nome": "SÃO RAFAEL",
+   "endereco": "QUADRA 9 LOTE 11",
+   "ra": "Gama",
+   "cep": "72425090",
+   "telefone": "(61) 3384-5857",
+   "lat": -16.01015,
+   "lng": -48.071595
+  },
+  {
+   "cnpj": "01276256003538",
+   "nome": "DROGAFUJI",
+   "endereco": "AREA ESPECIAL 04 LOTE G E H BLOCO B LOJA 09",
+   "ra": "Guará",
+   "cep": "71070640",
+   "telefone": null,
+   "lat": -15.84122,
+   "lng": -47.984364
+  },
+  {
+   "cnpj": "06277527000144",
+   "nome": "DROGARIA 44",
+   "endereco": "E/Q 42/44 BLOCO A LOTE 01 LOJA 14",
+   "ra": "Guará",
+   "cep": "71070015",
+   "telefone": null,
+   "lat": -15.846407,
+   "lng": -47.967361
+  },
+  {
+   "cnpj": "00484543000121",
+   "nome": "DROGARIA PARANÁ",
+   "endereco": "QI 20 BLOCO A LOTE 16",
+   "ra": "Guará",
+   "cep": "71015616",
+   "telefone": "(61) 3568-7704",
+   "lat": -15.820454,
+   "lng": -47.982646
+  },
+  {
+   "cnpj": "00447821008821",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "EQ 31/33 LOTE 5 LOJA 01 01B 02 03 05 E 06",
+   "ra": "Guará",
+   "cep": "71065901",
+   "telefone": null,
+   "lat": -15.840837,
+   "lng": -47.972669
+  },
+  {
+   "cnpj": "00447821008740",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QE 11 AREA ESPECIAL L LOJAS 13,14,15,16,17 E 18 SALA 116",
+   "ra": "Guará",
+   "cep": "71020721",
+   "telefone": "(61) 3565-2452",
+   "lat": -15.821001,
+   "lng": -47.981076
+  },
+  {
+   "cnpj": "00447821012268",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QI 27 BLOCO A LOJA 14 15 E 16",
+   "ra": "Guará",
+   "cep": "71060270",
+   "telefone": null,
+   "lat": -15.839437,
+   "lng": -47.978134
+  },
+  {
+   "cnpj": "61585865033165",
+   "nome": "DROGASIL",
+   "endereco": "AREAS ISOLADAS/SUDOESTE AREA 6580 LOJA 231-F/232",
+   "ra": "Guará",
+   "cep": "71219900",
+   "telefone": null,
+   "lat": -15.833228,
+   "lng": -47.955863
+  },
+  {
+   "cnpj": "19714749000129",
+   "nome": "DROGARIA BEM ESTAR",
+   "endereco": "QUADRA 03 LOTE 01 LOJA 02 DELLAGO",
+   "ra": "Itapoã",
+   "cep": "71590000",
+   "telefone": null,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "03730556000121",
+   "nome": "DROGARIA MANGUEIRAL",
+   "endereco": "SHMA - PRACA DE ATIVIDADES 4 - PA4 - PORTAL DAS CAVIUNAS LOTE 04 LOJA 108 E 109",
+   "ra": "Jardim Botânico",
+   "cep": "71699160",
+   "telefone": "(61) 3427-8444",
+   "lat": -15.894503,
+   "lng": -47.801682
+  },
+  {
+   "cnpj": "00447821008902",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SH JARDIM BOTANICO AVENIDA DO SOL QUADRA 02 RUA 04 LOTE A80 LOJA A",
+   "ra": "Jardim Botânico",
+   "cep": "71680383",
+   "telefone": "(61) 3254-5122",
+   "lat": -15.880486,
+   "lng": -47.812103
+  },
+  {
+   "cnpj": "01276256001756",
+   "nome": "DROGAFUJI",
+   "endereco": "SHIN EPPN CANTEIRO CENTRAL LOTE 03 LOJA 10 TERREO",
+   "ra": "Lago Norte",
+   "cep": "71505000",
+   "telefone": null,
+   "lat": -15.725497,
+   "lng": -47.875598
+  },
+  {
+   "cnpj": "01276256001403",
+   "nome": "DROGAFUJI",
+   "endereco": "SHIN EPPN CANTEIRO CENTRAL LOTE 15 BLOCO B LOJA 22 E 26 TERREO LAGO NORTE",
+   "ra": "Lago Norte",
+   "cep": "71535000",
+   "telefone": null,
+   "lat": -15.759625,
+   "lng": -47.831587
+  },
+  {
+   "cnpj": "00447821003277",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHIN CA 1 BL B LOJA 01 LOTE B TERREO",
+   "ra": "Lago Norte",
+   "cep": "71503501",
+   "telefone": null,
+   "lat": -15.721267,
+   "lng": -47.882448
+  },
+  {
+   "cnpj": "00447821002114",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHIN EPPN CANTEIRO CENTRAL LOTE 02 LOJA 01 TERREO SALA 103 SUBSOLO",
+   "ra": "Lago Norte",
+   "cep": "71510000",
+   "telefone": null,
+   "lat": -15.725309,
+   "lng": -47.875923
+  },
+  {
+   "cnpj": "00447821003358",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHIN EPPN CANTEIRO CENTRAL LOTE 11 LOJA 23 27 E 31",
+   "ra": "Lago Norte",
+   "cep": "71515400",
+   "telefone": null,
+   "lat": -15.744519,
+   "lng": -47.850211
+  },
+  {
+   "cnpj": "61585865036008",
+   "nome": "DROGASIL",
+   "endereco": "SHIN CA 04 BLOCO A LOJA 28/29/30 PISO SEMI-ENTERRADO LAGO NORTE",
+   "ra": "Lago Norte",
+   "cep": "71503504",
+   "telefone": null,
+   "lat": -15.720718,
+   "lng": -47.885834
+  },
+  {
+   "cnpj": "00447821009208",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHI/SUL QI 09 BLOCO C LOJA 18, 24, 40 E 46 EDIF ARCA CENTER I",
+   "ra": "Lago Sul",
+   "cep": "71625035",
+   "telefone": null,
+   "lat": -15.830963,
+   "lng": -47.874913
+  },
+  {
+   "cnpj": "00447821009470",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHIS CC QI 05 BLOCO C LOJAS 25 E 33 SALA 26 TERREO MEZANINO SLJ 29",
+   "ra": "Lago Sul",
+   "cep": "71615530",
+   "telefone": null,
+   "lat": -15.846052,
+   "lng": -47.895027
+  },
+  {
+   "cnpj": "00447821009046",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHIS CL QI 15 BLOCO E LOJA 24 E 46",
+   "ra": "Lago Sul",
+   "cep": "71635570",
+   "telefone": null,
+   "lat": -15.851316,
+   "lng": -47.876983
+  },
+  {
+   "cnpj": "00447821009127",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHIS CL QI 25 BLOCO E LOJA 24 28 31 35 56 59 63",
+   "ra": "Lago Sul",
+   "cep": "71660200",
+   "telefone": null,
+   "lat": -15.83543,
+   "lng": -47.833938
+  },
+  {
+   "cnpj": "00447821008406",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHIS QI 11 BLOCO K LOJA 10",
+   "ra": "Lago Sul",
+   "cep": "71625205",
+   "telefone": null,
+   "lat": -15.836226,
+   "lng": -47.86822
+  },
+  {
+   "cnpj": "61412110061022",
+   "nome": "DROGARIAS PACHECO",
+   "endereco": "SMDB CONJUNTO 12 BLOCO H LOJA: 105 106 107 E 110, : CL",
+   "ra": "Lago Sul",
+   "cep": "71680118",
+   "telefone": null,
+   "lat": -15.857348,
+   "lng": -47.832659
+  },
+  {
+   "cnpj": "61585865033750",
+   "nome": "DROGASIL",
+   "endereco": "SHIS QI 5 BLOCO C LOJA 39 SLJ 37",
+   "ra": "Lago Sul",
+   "cep": "71615530",
+   "telefone": null,
+   "lat": -15.846052,
+   "lng": -47.895027
+  },
+  {
+   "cnpj": "61585865033084",
+   "nome": "DROGASIL",
+   "endereco": "SHIS/CC QI 5 BL C LOJA 10,11",
+   "ra": "Lago Sul",
+   "cep": "71615530",
+   "telefone": null,
+   "lat": -15.846052,
+   "lng": -47.895027
+  },
+  {
+   "cnpj": "61585865032860",
+   "nome": "DROGASIL",
+   "endereco": "SHIS/CL QI 11 BL O LOJA 46",
+   "ra": "Lago Sul",
+   "cep": "71625205",
+   "telefone": null,
+   "lat": -15.835621,
+   "lng": -47.867406
+  },
+  {
+   "cnpj": "13985470000101",
+   "nome": "BAND FARMA",
+   "endereco": "AVENIDA CENTRAL LOTE 336/342",
+   "ra": "Núcleo Bandeirante",
+   "cep": "71720500",
+   "telefone": "(61) 3386-1024",
+   "lat": -15.867993,
+   "lng": -47.963076
+  },
+  {
+   "cnpj": "02010627000159",
+   "nome": "DROGACINTIA",
+   "endereco": "AVENIDA CENTRAL BLOCOS 525/635 (LADO IMPAR) LOTE 565 LOJA 01 LOTE 585",
+   "ra": "Núcleo Bandeirante",
+   "cep": "71710520",
+   "telefone": "(61) 3568-9386",
+   "lat": -15.868694,
+   "lng": -47.965932
+  },
+  {
+   "cnpj": "00447821009550",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "AVENIDA CENTRAL BLOCOS (LADO IMPAR) 525/635 585 LOTE 585 TERREO",
+   "ra": "Núcleo Bandeirante",
+   "cep": "71710520",
+   "telefone": null,
+   "lat": -15.868694,
+   "lng": -47.965932
+  },
+  {
+   "cnpj": "00447821004753",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QUADRA 2 AREA ESPECIAL 4",
+   "ra": "Núcleo Bandeirante",
+   "cep": "71736209",
+   "telefone": null,
+   "lat": -15.867146,
+   "lng": -47.974237
+  },
+  {
+   "cnpj": "10259805000108",
+   "nome": "DROGARIA SANTA TEREZA",
+   "endereco": "AVENIDA 3A. AVENIDA TIPO COMERCIO LOTE 662A LOJA",
+   "ra": "Núcleo Bandeirante",
+   "cep": "71720525",
+   "telefone": "(61) 3386-7268",
+   "lat": -15.869512,
+   "lng": -47.965528
+  },
+  {
+   "cnpj": "61585865034722",
+   "nome": "DROGASIL",
+   "endereco": "AVENIDA NB AVENIDA CENTRAL LT 487/493 LOJA 01,02",
+   "ra": "Núcleo Bandeirante",
+   "cep": "71710510",
+   "telefone": null,
+   "lat": -15.868052,
+   "lng": -47.964716
+  },
+  {
+   "cnpj": "17661409000151",
+   "nome": "DROGARIA BIGFARMA",
+   "endereco": "QUADRA 27 CONJUNTO 19 LOTE 19 E SBSL LJ 01/02",
+   "ra": "Paranoá",
+   "cep": "71572707",
+   "telefone": null,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "19376483000151",
+   "nome": "DROGARIA COMUNITÁRIA",
+   "endereco": "QUADRA 13 CONJUNTO 7 LOTE 01 LOJA 01",
+   "ra": "Paranoá",
+   "cep": "71571313",
+   "telefone": null,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "02006666000182",
+   "nome": "DROGARIA E PERFUMARIA PARANOÁ",
+   "endereco": "QUADRA 26 CONJUNTO 20 LOTE 16 LOJA 01",
+   "ra": "Paranoá",
+   "cep": "71572607",
+   "telefone": "(61) 3369-1204",
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "08692807000144",
+   "nome": "DROGARIA FAMILIA",
+   "endereco": "AVENIDA PARANOA QUADRA 30 CONJUNTO 22 LOTE 10 LOJA 01",
+   "ra": "Paranoá",
+   "cep": "71573030",
+   "telefone": "(61) 3550-6619",
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "10461402000147",
+   "nome": "DROGARIA NOVA BAHIA",
+   "endereco": "QUADRA 30 CONJ 22 LOTE 19 LOJA 02",
+   "ra": "Paranoá",
+   "cep": "71573030",
+   "telefone": "(61) 3369-5835",
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "00447821008317",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QD 17 CONJUNTO 9 LOTE 11",
+   "ra": "Paranoá",
+   "cep": "71571710",
+   "telefone": null,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "00447821007183",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "AVENIDA INDEPENDENCIA QUADRA 34 LOTE 05",
+   "ra": "Planaltina",
+   "cep": "73330002",
+   "telefone": "(61) 3254-5266",
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "61585865042741",
+   "nome": "DROGASIL",
+   "endereco": "AVENIDA INDEPENDENCIA QUADRAS 34 LOTE 06",
+   "ra": "Planaltina",
+   "cep": "73330002",
+   "telefone": null,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "61585865040293",
+   "nome": "DROGASIL",
+   "endereco": "ESPECIAL NORTE LOTE19",
+   "ra": "Planaltina",
+   "cep": "73340190",
+   "telefone": null,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "10564431000134",
+   "nome": "NATALFARMA",
+   "endereco": "RUA A LT 10 LOJA 01 E 02",
+   "ra": "Planaltina",
+   "cep": "73366053",
+   "telefone": "(61) 3488-3455",
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "01276256000270",
+   "nome": "DROGAFUJI",
+   "endereco": "SCN QUADRA 2 BLOCO D LOJA 169 TERREO",
+   "ra": "Plano Piloto",
+   "cep": "70712040",
+   "telefone": null,
+   "lat": -15.786866,
+   "lng": -47.884387
+  },
+  {
+   "cnpj": "01276256002302",
+   "nome": "DROGAFUJI",
+   "endereco": "SHCS CL QD 302 - A BLOCO D LOJA 07",
+   "ra": "Plano Piloto",
+   "cep": "70338520",
+   "telefone": null,
+   "lat": -15.802811,
+   "lng": -47.892506
+  },
+  {
+   "cnpj": "01276256000784",
+   "nome": "DROGAFUJI",
+   "endereco": "SHCS CL QUADRA 309 BLOCO C LOJA 35 E 37",
+   "ra": "Plano Piloto",
+   "cep": "70362530",
+   "telefone": "(61) 3244-0314",
+   "lat": -15.815355,
+   "lng": -47.907122
+  },
+  {
+   "cnpj": "00372383000714",
+   "nome": "DROGARIA BRASIL",
+   "endereco": "AVENIDA DO EXERCITO",
+   "ra": "Plano Piloto",
+   "cep": "70630000",
+   "telefone": null,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "03396064000141",
+   "nome": "DROGARIA BRASÍLIA",
+   "endereco": "RUA NOVA (ACAMP DFL)LOTE 41",
+   "ra": "Plano Piloto",
+   "cep": "70803170",
+   "telefone": "(61) 3306-1851",
+   "lat": -15.791302,
+   "lng": -47.851644
+  },
+  {
+   "cnpj": "97536452000124",
+   "nome": "DROGARIA MINAS GERAIS",
+   "endereco": "SHC/SUL, COMERCIO LOCAL, QUADRA 214 BLOCO B LOJA 36",
+   "ra": "Plano Piloto",
+   "cep": "70293520",
+   "telefone": "(61) 3323-1004",
+   "lat": -15.831014,
+   "lng": -47.915996
+  },
+  {
+   "cnpj": "61412110053356",
+   "nome": "DROGARIA PACHECO",
+   "endereco": "SHCS CL QD 112 BLOCO B LOJA 29",
+   "ra": "Plano Piloto",
+   "cep": "70375020",
+   "telefone": null,
+   "lat": -15.823352,
+   "lng": -47.914225
+  },
+  {
+   "cnpj": "05290365000111",
+   "nome": "DROGARIA POPULAR DOS GENÉRICOS",
+   "endereco": "SHC/SUL CL QUADRA 406 BLOCO A LOJA 13",
+   "ra": "Plano Piloto",
+   "cep": "70255510",
+   "telefone": null,
+   "lat": -15.818219,
+   "lng": -47.89581
+  },
+  {
+   "cnpj": "00447821006454",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "CLN 106 BLOCO B LOJA 24,38,48 54 TERREO",
+   "ra": "Plano Piloto",
+   "cep": "70742520",
+   "telefone": null,
+   "lat": -15.770866,
+   "lng": -47.884054
+  },
+  {
+   "cnpj": "00447821007930",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "CLNW 10/11 BLOCO G LOJA 06 07 08 E 09 EDIF PAULO ZIMBRES DOU CE",
+   "ra": "Plano Piloto",
+   "cep": "70686635",
+   "telefone": "(61) 3254-5225",
+   "lat": -15.743225,
+   "lng": -47.912595
+  },
+  {
+   "cnpj": "00447821007507",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "DN CONJUNTO A LOJA T 26",
+   "ra": "Plano Piloto",
+   "cep": "70077900",
+   "telefone": null,
+   "lat": -15.791283,
+   "lng": -47.883164
+  },
+  {
+   "cnpj": "00447821000685",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "HC/NORTE CL QD 314 BLOCO A LOJA 11 15 23 E 31",
+   "ra": "Plano Piloto",
+   "cep": "70767510",
+   "telefone": "(61) 3449-7909",
+   "lat": -15.744043,
+   "lng": -47.894222
+  },
+  {
+   "cnpj": "00447821007779",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "HC/SUL CL QUADRA 102 BLOCO C LOJA 19, 23",
+   "ra": "Plano Piloto",
+   "cep": "70330535",
+   "telefone": null,
+   "lat": -15.80188,
+   "lng": -47.88976
+  },
+  {
+   "cnpj": "00447821006616",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "HC/SUL CL QUADRA 114 BLOCO C LOJA 09",
+   "ra": "Plano Piloto",
+   "cep": "70377530",
+   "telefone": null,
+   "lat": -15.826979,
+   "lng": -47.919126
+  },
+  {
+   "cnpj": "00447821007850",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "HC/SUL CL QUADRA 302-A BLOCO D LOJA 29",
+   "ra": "Plano Piloto",
+   "cep": "70338540",
+   "telefone": null,
+   "lat": -15.802349,
+   "lng": -47.893291
+  },
+  {
+   "cnpj": "00447821000502",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SCS QUADRA 7 QUADRA 07 BLOCO A LOJA 01 T TERREO",
+   "ra": "Plano Piloto",
+   "cep": "70307000",
+   "telefone": "(61) 3213-5331",
+   "lat": -15.796084,
+   "lng": -47.891987
+  },
+  {
+   "cnpj": "00447821007264",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SETOR TERMINAL NORTE CONJ A LOJA 200",
+   "ra": "Plano Piloto",
+   "cep": "70770912",
+   "telefone": null,
+   "lat": -15.736329,
+   "lng": -47.900015
+  },
+  {
+   "cnpj": "00447821001576",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHCN CL QD 306 BLOCO B LOJA 45 51 E 75",
+   "ra": "Plano Piloto",
+   "cep": "70745520",
+   "telefone": null,
+   "lat": -15.768808,
+   "lng": -47.886773
+  },
+  {
+   "cnpj": "00447821000251",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHCN CL QD 312 BLOCO E LOJA 7 13 23 E 27",
+   "ra": "Plano Piloto",
+   "cep": "70765550",
+   "telefone": null,
+   "lat": -15.750687,
+   "lng": -47.893627
+  },
+  {
+   "cnpj": "00447821008589",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHCN CL QD. 209 BLOCO C LOJA 15 25 37 45 E 49",
+   "ra": "Plano Piloto",
+   "cep": "70854530",
+   "telefone": null,
+   "lat": -15.757646,
+   "lng": -47.882824
+  },
+  {
+   "cnpj": "00447821006969",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHCN CL QUADRA 111 BLOCO B LOJA 07 E 59",
+   "ra": "Plano Piloto",
+   "cep": "70754520",
+   "telefone": "(61) 3965-3950",
+   "lat": -15.752812,
+   "lng": -47.889504
+  },
+  {
+   "cnpj": "00447821000413",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHCN CL QUADRA 116 BLOCO B LOJA 03 07 E 11 SUBSL 86",
+   "ra": "Plano Piloto",
+   "cep": "70773520",
+   "telefone": null,
+   "lat": -15.739939,
+   "lng": -47.893636
+  },
+  {
+   "cnpj": "00447821001819",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHCN CL QUADRA 216 BLOCO C LOJA 16 20 30 TERREO SALA 110 E 111",
+   "ra": "Plano Piloto",
+   "cep": "70875530",
+   "telefone": null,
+   "lat": -15.738513,
+   "lng": -47.888897
+  },
+  {
+   "cnpj": "00447821008074",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHCNW CLNW QD 6/7 BLOCO A LOJA 1 A 8",
+   "ra": "Plano Piloto",
+   "cep": "70686008",
+   "telefone": null,
+   "lat": -15.754387,
+   "lng": -47.908828
+  },
+  {
+   "cnpj": "00447821004591",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHCNW CRNW QD 510 4 BLOCO A LOJA 2 A 5",
+   "ra": "Plano Piloto",
+   "cep": "70688140",
+   "telefone": null,
+   "lat": -15.745292,
+   "lng": -47.914576
+  },
+  {
+   "cnpj": "00447821001908",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHCS CL QD 209 BLOCO C LOJA 23",
+   "ra": "Plano Piloto",
+   "cep": "70272530",
+   "telefone": null,
+   "lat": -15.823298,
+   "lng": -47.90475
+  },
+  {
+   "cnpj": "00447821003005",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHCS CL QD 302 A BLOCO B LOJA 17 E 25",
+   "ra": "Plano Piloto",
+   "cep": "70338520",
+   "telefone": null,
+   "lat": -15.802811,
+   "lng": -47.892506
+  },
+  {
+   "cnpj": "00447821000170",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHCS CL QUADRA 102 BLOCO C LOJA 05",
+   "ra": "Plano Piloto",
+   "cep": "70330535",
+   "telefone": null,
+   "lat": -15.80188,
+   "lng": -47.88976
+  },
+  {
+   "cnpj": "00447821000332",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHCS COMERCIO LOCAL QUADRA 102 BLOCO C LOJA 05",
+   "ra": "Plano Piloto",
+   "cep": "70330535",
+   "telefone": null,
+   "lat": -15.80188,
+   "lng": -47.88976
+  },
+  {
+   "cnpj": "00447821002890",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHLS QUADRA 716 BLOCO H LOJA 11",
+   "ra": "Plano Piloto",
+   "cep": "70390904",
+   "telefone": "(61) 3251-2526",
+   "lat": -15.82732,
+   "lng": -47.929045
+  },
+  {
+   "cnpj": "61412110057262",
+   "nome": "DROGARIA SÃO PAULO",
+   "endereco": "SHCS CL QD 413 BLOCO D LOJA 16 E 22",
+   "ra": "Plano Piloto",
+   "cep": "70296540",
+   "telefone": null,
+   "lat": -15.831241,
+   "lng": -47.911655
+  },
+  {
+   "cnpj": "61412110061294",
+   "nome": "DROGARIAS PACHECO",
+   "endereco": "CLN 315 BLOCO B SETOR: SHCN CL, LOJA: 05 06 07 08 TERREO",
+   "ra": "Plano Piloto",
+   "cep": "70774520",
+   "telefone": null,
+   "lat": -15.743681,
+   "lng": -47.894725
+  },
+  {
+   "cnpj": "61412110056614",
+   "nome": "DROGARIAS PACHECO",
+   "endereco": "CLS 407 BLOCO D LOJA 04",
+   "ra": "Plano Piloto",
+   "cep": "70256540",
+   "telefone": null,
+   "lat": -15.819337,
+   "lng": -47.895306
+  },
+  {
+   "cnpj": "61412110058234",
+   "nome": "DROGARIAS PACHECO",
+   "endereco": "SHCS CL QD 107 LOJA 06 BLOCO D",
+   "ra": "Plano Piloto",
+   "cep": "70346540",
+   "telefone": null,
+   "lat": -15.815028,
+   "lng": -47.902715
+  },
+  {
+   "cnpj": "61412110054328",
+   "nome": "DROGARIAS PACHECO",
+   "endereco": "SHCS CL QD 302 -A, BLOCO A 34 LOJA 33 E 37",
+   "ra": "Plano Piloto",
+   "cep": "70338510",
+   "telefone": "(61) 3274-7400",
+   "lat": -15.803116,
+   "lng": -47.892379
+  },
+  {
+   "cnpj": "61412110051906",
+   "nome": "DROGARIAS PACHECO",
+   "endereco": "SHCS CL QD 304 BLOCO B LOJA 24",
+   "ra": "Plano Piloto",
+   "cep": "70337520",
+   "telefone": null,
+   "lat": -15.807648,
+   "lng": -47.896876
+  },
+  {
+   "cnpj": "61585865032789",
+   "nome": "DROGASIL",
+   "endereco": "SETOR COMERCIAL NORTE QUADRA 05 BLOCO A LOJA 52 W TERREO",
+   "ra": "Plano Piloto",
+   "cep": "70715900",
+   "telefone": null,
+   "lat": -15.786736,
+   "lng": -47.888962
+  },
+  {
+   "cnpj": "61585865034218",
+   "nome": "DROGASIL",
+   "endereco": "SETOR COMERCIAL SUL, QUADRA 07, BLOCO A, LOJA 01 T TERREO",
+   "ra": "Plano Piloto",
+   "cep": "70307902",
+   "telefone": null,
+   "lat": -15.796084,
+   "lng": -47.891987
+  },
+  {
+   "cnpj": "61585865043551",
+   "nome": "DROGASIL",
+   "endereco": "SETOR DE HABITACOES COLETIVAS NORTE - COMERCIO LOCAL QUADRA 307 BLOCO C LOJA 12",
+   "ra": "Plano Piloto",
+   "cep": "70746530",
+   "telefone": null,
+   "lat": -15.768421,
+   "lng": -47.887254
+  },
+  {
+   "cnpj": "61585865034307",
+   "nome": "DROGASIL",
+   "endereco": "SETOR DE HABITACOES COLETIVAS SUL/CL QD 102 BL C LOJA 35",
+   "ra": "Plano Piloto",
+   "cep": "70330535",
+   "telefone": null,
+   "lat": -15.80188,
+   "lng": -47.88976
+  },
+  {
+   "cnpj": "61585865032940",
+   "nome": "DROGASIL",
+   "endereco": "SETOR DE HABITACOES COLETIVAS SUL/CL QD 102 BL C LOJA 9",
+   "ra": "Plano Piloto",
+   "cep": "70330535",
+   "telefone": null,
+   "lat": -15.80188,
+   "lng": -47.88976
+  },
+  {
+   "cnpj": "61585865042407",
+   "nome": "DROGASIL",
+   "endereco": "SETOR HABITACOES COLETIVAS SUL - COMERCIO LOCAL QUADRA 307 BLOCO D LOJA 11",
+   "ra": "Plano Piloto",
+   "cep": "70354540",
+   "telefone": null,
+   "lat": -15.81143,
+   "lng": -47.902121
+  },
+  {
+   "cnpj": "61585865035028",
+   "nome": "DROGASIL",
+   "endereco": "SETOR HOSPITAR LOCAL SUL QUADRA 716 CONJUNTO B BLOCO 05 LOJA 15,16",
+   "ra": "Plano Piloto",
+   "cep": "70390700",
+   "telefone": null,
+   "lat": -15.82639,
+   "lng": -47.92969
+  },
+  {
+   "cnpj": "61585865033670",
+   "nome": "DROGASIL",
+   "endereco": "SHCN CL QD 210 BL C LOJA 09 TERREO",
+   "ra": "Plano Piloto",
+   "cep": "70862530",
+   "telefone": null,
+   "lat": -15.75718,
+   "lng": -47.882974
+  },
+  {
+   "cnpj": "61585865033327",
+   "nome": "DROGASIL",
+   "endereco": "SHCN CL QD 308 BLOCO E LOJA 53 - 63 TERREO",
+   "ra": "Plano Piloto",
+   "cep": "70747550",
+   "telefone": "(61) 3349-2372",
+   "lat": -15.763087,
+   "lng": -47.889654
+  },
+  {
+   "cnpj": "61585865034137",
+   "nome": "DROGASIL",
+   "endereco": "SHCN CL QUADRA 104 BLOCO D LOJA 12 18 26 E 30",
+   "ra": "Plano Piloto",
+   "cep": "70733540",
+   "telefone": null,
+   "lat": -15.777125,
+   "lng": -47.883917
+  },
+  {
+   "cnpj": "61585865039287",
+   "nome": "DROGASIL",
+   "endereco": "SHCN CL QUADRA 315 BLOCO C LOJA 04 08 12 16 20 74 TERREO",
+   "ra": "Plano Piloto",
+   "cep": "70774530",
+   "telefone": "(61) 3349-7923",
+   "lat": -15.743786,
+   "lng": -47.895079
+  },
+  {
+   "cnpj": "61585865042318",
+   "nome": "DROGASIL",
+   "endereco": "SHCS CL 102 BLOCO A LOJA 7",
+   "ra": "Plano Piloto",
+   "cep": "70330515",
+   "telefone": null,
+   "lat": -15.802443,
+   "lng": -47.888912
+  },
+  {
+   "cnpj": "61585865042580",
+   "nome": "DROGASIL",
+   "endereco": "SHCS CL QUADRA 116 BLOCO B LOJA 31 E 37",
+   "ra": "Plano Piloto",
+   "cep": "70386520",
+   "telefone": "(61) 3345-2313",
+   "lat": -15.831109,
+   "lng": -47.924329
+  },
+  {
+   "cnpj": "61585865033831",
+   "nome": "DROGASIL",
+   "endereco": "SHCS CL QUADRA 314 BLOCO D LOJA 34",
+   "ra": "Plano Piloto",
+   "cep": "70383540",
+   "telefone": null,
+   "lat": -15.826483,
+   "lng": -47.923223
+  },
+  {
+   "cnpj": "61585865034994",
+   "nome": "DROGASIL",
+   "endereco": "TERMINAL RODOVIARIO DO PLANO PILOTO, PLATAFORMA MEZANINO",
+   "ra": "Plano Piloto",
+   "cep": "70089000",
+   "telefone": null,
+   "lat": -15.7934887,
+   "lng": -47.8824501
+  },
+  {
+   "cnpj": "06626253033750",
+   "nome": "FARMÁCIA PAGUE MENOS",
+   "endereco": "SHC/NORTE CL QUADRA 311 BLOCO A LOJA 72",
+   "ra": "Plano Piloto",
+   "cep": "70757510",
+   "telefone": "(61) 3242-2310",
+   "lat": -15.756008,
+   "lng": -47.890383
+  },
+  {
+   "cnpj": "06626253062262",
+   "nome": "FARMÁCIA PAGUE MENOS",
+   "endereco": "SHCNW CRNW QUADRA 511 BL A 01 LOJA 1",
+   "ra": "Plano Piloto",
+   "cep": "70688260",
+   "telefone": null,
+   "lat": -15.742893,
+   "lng": -47.914779
+  },
+  {
+   "cnpj": "06626253030573",
+   "nome": "FARMÁCIA PAGUE MENOS",
+   "endereco": "SHCS CL QD 309, BLOCO D LOJA 01",
+   "ra": "Plano Piloto",
+   "cep": "70362540",
+   "telefone": "(61) 3242-0351",
+   "lat": -15.815237,
+   "lng": -47.907213
+  },
+  {
+   "cnpj": "06626253053786",
+   "nome": "FARMÁCIA PAGUE MENOS",
+   "endereco": "SHCS CL QD 407 BLOCO D LOJA 20",
+   "ra": "Plano Piloto",
+   "cep": "70256540",
+   "telefone": null,
+   "lat": -15.819435,
+   "lng": -47.895224
+  },
+  {
+   "cnpj": "06626253041931",
+   "nome": "FARMÁCIA PAGUE MENOS",
+   "endereco": "SHCS CR QD 516 BL B LJ 25, 28",
+   "ra": "Plano Piloto",
+   "cep": "70381525",
+   "telefone": "(61) 3345-1505",
+   "lat": -15.828741,
+   "lng": -47.928198
+  },
+  {
+   "cnpj": "06626253038396",
+   "nome": "PAGUE MENOS",
+   "endereco": "SHCN CL QD 106 BLOCO C LOJA 10",
+   "ra": "Plano Piloto",
+   "cep": "70742530",
+   "telefone": null,
+   "lat": -15.770937,
+   "lng": -47.884417
+  },
+  {
+   "cnpj": "61585865044108",
+   "nome": "RAIA DROGASIL",
+   "endereco": "CLS 305 BLOCO D SETOR SHCS CL LOJA 35 37",
+   "ra": "Plano Piloto",
+   "cep": "70352540",
+   "telefone": null,
+   "lat": -15.807405,
+   "lng": -47.897646
+  },
+  {
+   "cnpj": "61585865115641",
+   "nome": "RAIA DROGASIL",
+   "endereco": "SHCN - CL - QUADRA 303 - BLOCO E LOJA 06,68 E 72",
+   "ra": "Plano Piloto",
+   "cep": "70735500",
+   "telefone": null,
+   "lat": -15.780552,
+   "lng": -47.886184
+  },
+  {
+   "cnpj": "61585865121536",
+   "nome": "RAIA DROGASIL",
+   "endereco": "SHCN CL QUADRA 204 BLOCO C LOJA 02,03,04,05 TERREO",
+   "ra": "Plano Piloto",
+   "cep": "70842530",
+   "telefone": null,
+   "lat": -15.776694,
+   "lng": -47.87829
+  },
+  {
+   "cnpj": "01276256001675",
+   "nome": "DROGAFUJI",
+   "endereco": "QUADRA 103 LOTE 10 LOJA 01",
+   "ra": "Recanto das Emas",
+   "cep": "72600300",
+   "telefone": null,
+   "lat": -15.903524,
+   "lng": -48.065544
+  },
+  {
+   "cnpj": "11042607000150",
+   "nome": "DROGAPLAN",
+   "endereco": "QUADRA 203, AVENIDA RECANTO DAS EMAS, LOTE 39, LOJA 05",
+   "ra": "Recanto das Emas",
+   "cep": "72610300",
+   "telefone": "(61) 3021-4001",
+   "lat": -15.905015,
+   "lng": -48.065748
+  },
+  {
+   "cnpj": "03556637000157",
+   "nome": "DROGARIA ECONÔMICA",
+   "endereco": "QUADRA 109 AVENIDA RECANTO DAS EMAS LOTE 5 LOJA 3",
+   "ra": "Recanto das Emas",
+   "cep": "72602100",
+   "telefone": "(61) 3331-2036",
+   "lat": -15.911369,
+   "lng": -48.094406
+  },
+  {
+   "cnpj": "08699200000196",
+   "nome": "DROGARIA MARANHENSE",
+   "endereco": "QUADRA 307 CONJUNTO 16 02 LOTE 02",
+   "ra": "Recanto das Emas",
+   "cep": "72621417",
+   "telefone": "(61) 3332-2464",
+   "lat": -15.919829,
+   "lng": -48.101459
+  },
+  {
+   "cnpj": "00447821010648",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "AVENIDA RECANTO DAS EMAS QUADRA 201 LOTE 17 LOJA 01",
+   "ra": "Recanto das Emas",
+   "cep": "72610117",
+   "telefone": "(61) 3254-2262",
+   "lat": -15.90234,
+   "lng": -48.05591
+  },
+  {
+   "cnpj": "00447821002386",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "AVENIDA RECANTO QUADRA 206 LOTE 19",
+   "ra": "Recanto das Emas",
+   "cep": "72610626",
+   "telefone": null,
+   "lat": -15.904023,
+   "lng": -48.071975
+  },
+  {
+   "cnpj": "00447821004249",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QUADRA 103 AVENIDA RECANTO DAS EMAS LOTE 09",
+   "ra": "Recanto das Emas",
+   "cep": "72600329",
+   "telefone": null,
+   "lat": -15.903498,
+   "lng": -48.065455
+  },
+  {
+   "cnpj": "61585865034480",
+   "nome": "DROGASIL",
+   "endereco": "AVENIDA RECANTO DAS EMAS QUADRA 300 LOTE 33",
+   "ra": "Recanto das Emas",
+   "cep": "72620159",
+   "telefone": "(61) 3578-5213",
+   "lat": -15.906828,
+   "lng": -48.081595
+  },
+  {
+   "cnpj": "04070623000191",
+   "nome": "DROGARIA E PERFUMARIA BORGES",
+   "endereco": "RF CLS 04 BLOCO A LOTE 01 LOJA 01",
+   "ra": "Riacho Fundo",
+   "cep": "71820511",
+   "telefone": null,
+   "lat": -15.883602,
+   "lng": -48.015058
+  },
+  {
+   "cnpj": "17247286000107",
+   "nome": "DROGARIA ANA LUÍSA",
+   "endereco": "QS 14 BLOCO D LOTE 06 LOJA 01",
+   "ra": "Riacho Fundo II",
+   "cep": "71884550",
+   "telefone": "(61) 3404-1395",
+   "lat": -15.945727,
+   "lng": -48.035451
+  },
+  {
+   "cnpj": "08404574000137",
+   "nome": "DROGARIA DENIS",
+   "endereco": "QN 14-B CONJUNTO 05 LOTE 22",
+   "ra": "Riacho Fundo II",
+   "cep": "71881125",
+   "telefone": null,
+   "lat": -15.897524,
+   "lng": -48.04767
+  },
+  {
+   "cnpj": "03841714000110",
+   "nome": "DROGARIA HIPERFARMA",
+   "endereco": "QN 15 ACONJUNTO 01 LOTE 01 LOJA 01",
+   "ra": "Riacho Fundo II",
+   "cep": "71881311",
+   "telefone": null,
+   "lat": -15.896947,
+   "lng": -48.047258
+  },
+  {
+   "cnpj": "07817377000187",
+   "nome": "DROGARIA HIPERFARMA",
+   "endereco": "QN 15C CONJUNTO 04 LOTE 09 LOJA 01",
+   "ra": "Riacho Fundo II",
+   "cep": "71881334",
+   "telefone": null,
+   "lat": -15.894949,
+   "lng": -48.047757
+  },
+  {
+   "cnpj": "03644953000180",
+   "nome": "DROGARIA MAIS VIDA",
+   "endereco": "QN 8C CONJUNTO 3 LOTE 36",
+   "ra": "Riacho Fundo II",
+   "cep": "71880133",
+   "telefone": "(61) 3333-5954",
+   "lat": -15.903019,
+   "lng": -48.045314
+  },
+  {
+   "cnpj": "03359898000187",
+   "nome": "REDE BRASIL DRUGSTORE",
+   "endereco": "SCSV QUADRA 01 CONJUNTO 02 LOTE 04",
+   "ra": "SCIA/Estrutural",
+   "cep": "71300000",
+   "telefone": "(61) 3224-4076",
+   "lat": -15.780641,
+   "lng": -47.988251
+  },
+  {
+   "cnpj": "00844944000145",
+   "nome": "DROGA VIDA DO TRABALHADOR",
+   "endereco": "QN 513 CONJUNTO A LOTE 01 LOJA 02",
+   "ra": "Samambaia",
+   "cep": "72315501",
+   "telefone": null,
+   "lat": -15.891928,
+   "lng": -48.106329
+  },
+  {
+   "cnpj": "08761040000168",
+   "nome": "DROGA VIDA DO TRABALHADOR",
+   "endereco": "QR 406 CONJUNTO 16 LOTE 01",
+   "ra": "Samambaia",
+   "cep": "72318217",
+   "telefone": "(61) 3358-3379",
+   "lat": -15.86204,
+   "lng": -48.082146
+  },
+  {
+   "cnpj": "12020875000134",
+   "nome": "DROGAFORTE",
+   "endereco": "QR 408 CONJUNTO 16 LOTE 01",
+   "ra": "Samambaia",
+   "cep": "72318318",
+   "telefone": "(61) 3029-4364",
+   "lat": -15.860606,
+   "lng": -48.082575
+  },
+  {
+   "cnpj": "01276256001241",
+   "nome": "DROGAFUJI",
+   "endereco": "QN 314 CJ 1 LT 2",
+   "ra": "Samambaia",
+   "cep": "72308201",
+   "telefone": null,
+   "lat": -15.872397,
+   "lng": -48.067411
+  },
+  {
+   "cnpj": "11723450000129",
+   "nome": "DROGALANA",
+   "endereco": "QS 108 CONJUNTO 02 LOTE 05 LOJA 01",
+   "ra": "Samambaia",
+   "cep": "72302520",
+   "telefone": "(61) 3458-3016",
+   "lat": -15.873444,
+   "lng": -48.076772
+  },
+  {
+   "cnpj": "07807849000110",
+   "nome": "DROGARIA ECONÔMICA",
+   "endereco": "QS 410 CONJUNTO F LOTES 01E03 LOJA 08 E 09",
+   "ra": "Samambaia",
+   "cep": "72320526",
+   "telefone": "(61) 3358-8094",
+   "lat": -15.861866,
+   "lng": -48.076572
+  },
+  {
+   "cnpj": "10926199000137",
+   "nome": "DROGARIA NOVA FARMA",
+   "endereco": "QR 323 CONJUNTO 12 26 LOJA 01",
+   "ra": "Samambaia",
+   "cep": "72309612",
+   "telefone": null,
+   "lat": -15.897971,
+   "lng": -48.121066
+  },
+  {
+   "cnpj": "00447821003510",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QD 302 CONJUNTO 7 LOTE 01 LOJA 03 CENTRO URBANO",
+   "ra": "Samambaia",
+   "cep": "72300643",
+   "telefone": null,
+   "lat": -15.877515,
+   "lng": -48.084198
+  },
+  {
+   "cnpj": "00447821006888",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QN 314 CONJUNTO 1 LT 1",
+   "ra": "Samambaia",
+   "cep": "72308201",
+   "telefone": null,
+   "lat": -15.872431,
+   "lng": -48.067521
+  },
+  {
+   "cnpj": "00447821009712",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QS 408 CONJUNTO B BLOCO A LOTE 02 LOJA 01",
+   "ra": "Samambaia",
+   "cep": "72318592",
+   "telefone": null,
+   "lat": -15.864246,
+   "lng": -48.080596
+  },
+  {
+   "cnpj": "00447821002548",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QS 412 CONJUNTO D LOTE 2 LOJA 02",
+   "ra": "Samambaia",
+   "cep": "72320554",
+   "telefone": null,
+   "lat": -15.8607,
+   "lng": -48.073845
+  },
+  {
+   "cnpj": "17978448000187",
+   "nome": "DROGARIA SAÚDE",
+   "endereco": "QN 310 CONJ 01 LOTE 01 LOJA 08",
+   "ra": "Samambaia",
+   "cep": "72306701",
+   "telefone": "(61) 3562-5098",
+   "lat": -15.873903,
+   "lng": -48.072132
+  },
+  {
+   "cnpj": "12091996000177",
+   "nome": "DROGARIA VIDA",
+   "endereco": "QN 305 CONJUNTO 1 LOTE 02 LOJA 01",
+   "ra": "Samambaia",
+   "cep": "72305201",
+   "telefone": null,
+   "lat": -15.882977,
+   "lng": -48.097109
+  },
+  {
+   "cnpj": "09488068000136",
+   "nome": "DROGARIA VIDE BULA",
+   "endereco": "QR 502 CJ 1 LT 1",
+   "ra": "Samambaia",
+   "cep": "72310401",
+   "telefone": "(61) 3358-2689",
+   "lat": -15.883184,
+   "lng": -48.080639
+  },
+  {
+   "cnpj": "61585865042660",
+   "nome": "DROGASIL",
+   "endereco": "QN 314 CONJUNTO 1 LOTE 1 ANDAR 1",
+   "ra": "Samambaia",
+   "cep": "72308201",
+   "telefone": "(61) 3357-1073",
+   "lat": -15.872431,
+   "lng": -48.067521
+  },
+  {
+   "cnpj": "10189792000148",
+   "nome": "FARMÁCIAS DESCONTÃO",
+   "endereco": "QN 206 CONJUNTO B LOTE 03",
+   "ra": "Samambaia",
+   "cep": "72316502",
+   "telefone": null,
+   "lat": -15.865749,
+   "lng": -48.081069
+  },
+  {
+   "cnpj": "12028058000122",
+   "nome": "FARMÁCIAS DESCONTÃO",
+   "endereco": "QS 402 CONJUNTO B LT 01 LOJA 04",
+   "ra": "Samambaia",
+   "cep": "72318522",
+   "telefone": null,
+   "lat": -15.868474,
+   "lng": -48.086831
+  },
+  {
+   "cnpj": "10924360000133",
+   "nome": "DROGAMIX",
+   "endereco": "PORTO RICO QUADRA 12 LOTE 12 LOJA 01",
+   "ra": "Santa Maria",
+   "cep": "72504003",
+   "telefone": "(61) 3037-9123",
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "07393162000186",
+   "nome": "DROGARIA BEM VIVER",
+   "endereco": "CL 216 LOTE H LOJA 03",
+   "ra": "Santa Maria",
+   "cep": "72546220",
+   "telefone": "(61) 3394-1693",
+   "lat": -16.005377,
+   "lng": -47.995207
+  },
+  {
+   "cnpj": "00447821015798",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SETOR NORTE CL 214 LOTE D LOJA 3C E 3D SALA 112 ANDAR 1",
+   "ra": "Santa Maria",
+   "cep": "72544224",
+   "telefone": null,
+   "lat": -16.00688,
+   "lng": -48.000611
+  },
+  {
+   "cnpj": "05284619000199",
+   "nome": "DROGARIA SOCIAL",
+   "endereco": "COMERCIO LOCAL CL 103 LOTE E-35",
+   "ra": "Santa Maria",
+   "cep": "72503200",
+   "telefone": "(61) 3393-6049",
+   "lat": -16.037033,
+   "lng": -48.034414
+  },
+  {
+   "cnpj": "07098159000130",
+   "nome": "DROGARIA SOCIAL",
+   "endereco": "SETOR NORTE QUADRA RESIDENCIAL 216 CONJUNTO N LOTE 16",
+   "ra": "Santa Maria",
+   "cep": "72546514",
+   "telefone": "(61) 3395-1120",
+   "lat": -16.007409,
+   "lng": -47.993298
+  },
+  {
+   "cnpj": "61412110064714",
+   "nome": "DROGARIAS PACHECO",
+   "endereco": "CL 116 LOTE D LOJA 01,02,03,09,10 E 11",
+   "ra": "Santa Maria",
+   "cep": "72546200",
+   "telefone": null,
+   "lat": -16.004619,
+   "lng": -47.994945
+  },
+  {
+   "cnpj": "11278502000103",
+   "nome": "FARMASETE DROGARIA",
+   "endereco": "QR 317 CONJUNTO A LOTE 20 LOJA 01",
+   "ra": "Santa Maria",
+   "cep": "72547601",
+   "telefone": "(61) 3395-3277",
+   "lat": -16.010043,
+   "lng": -47.992149
+  },
+  {
+   "cnpj": "01276256002213",
+   "nome": "DROGAFUJI",
+   "endereco": "QUADRA CENTRAL BLOCO 12 LOTE 13",
+   "ra": "Sobradinho",
+   "cep": "73010522",
+   "telefone": null,
+   "lat": -15.650918,
+   "lng": -47.789774
+  },
+  {
+   "cnpj": "07338333000174",
+   "nome": "DROGARIA IMPÉRIO",
+   "endereco": "IMPERIO DOS NOBRES MC 01 LOTE 23 LOJAS 01, 02, 03 E 04",
+   "ra": "Sobradinho",
+   "cep": "73251901",
+   "telefone": "(61) 3302-4547",
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "00447821014120",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QD 12 CL 01 LOJA 02",
+   "ra": "Sobradinho",
+   "cep": "73011005",
+   "telefone": null,
+   "lat": -15.649619,
+   "lng": -47.791183
+  },
+  {
+   "cnpj": "00447821010133",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QUADRA 04 COMERCIO LOCAL CL 08 LOJA 01 E 02",
+   "ra": "Sobradinho",
+   "cep": "73025040",
+   "telefone": "(61) 2451-5512",
+   "lat": -15.652794,
+   "lng": -47.801744
+  },
+  {
+   "cnpj": "00447821001657",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QUADRA 8 BLOCO 18 LOTES 8/9 LOJA 01/02",
+   "ra": "Sobradinho",
+   "cep": "73005518",
+   "telefone": null,
+   "lat": -15.645851,
+   "lng": -47.801737
+  },
+  {
+   "cnpj": "00447821010214",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "QUADRA CENTRAL BLOCO 10 LT 10 LOJA 01",
+   "ra": "Sobradinho",
+   "cep": "73010700",
+   "telefone": null,
+   "lat": -15.653684,
+   "lng": -47.794718
+  },
+  {
+   "cnpj": "61585865043632",
+   "nome": "DROGASIL",
+   "endereco": "SB - CENTRAL BLOCO 12 LOTE 12 LOJA 01 E 02",
+   "ra": "Sobradinho",
+   "cep": "73010522",
+   "telefone": null,
+   "lat": -15.650918,
+   "lng": -47.789774
+  },
+  {
+   "cnpj": "07326938000145",
+   "nome": "NOSSA PHARMA",
+   "endereco": "LARA CONJUNTO A LOTE 01 NOVA COLINA",
+   "ra": "Sobradinho",
+   "cep": "73270505",
+   "telefone": "(61) 3453-1015",
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "07555572000186",
+   "nome": "DROGARIA ALTERNATIVA",
+   "endereco": "AR 09 CONJUNTO 01 LOTE 01 LOJA 01",
+   "ra": "Sobradinho II",
+   "cep": "73062001",
+   "telefone": "(61) 3483-1115",
+   "lat": -15.641279,
+   "lng": -47.826153
+  },
+  {
+   "cnpj": "06926940000192",
+   "nome": "DROGARIA COLORADO",
+   "endereco": "SOLAR DE ATHENAS CONJ CM LOTE 25 LOJA 01 E 02",
+   "ra": "Sobradinho II",
+   "cep": "73105903",
+   "telefone": "(61) 3963-5393",
+   "lat": -15.669936,
+   "lng": -47.84508
+  },
+  {
+   "cnpj": "00372383000803",
+   "nome": "DROGARIA BRASIL",
+   "endereco": "CLSW 105 BLOCO C SHC/SW CLSW 105 BL C ENTRADA 18 E 44 LJS22 24 E 26 TERREO",
+   "ra": "Sudoeste/Octogonal",
+   "cep": "70670433",
+   "telefone": null,
+   "lat": -15.808146,
+   "lng": -47.934951
+  },
+  {
+   "cnpj": "00372383000200",
+   "nome": "DROGARIA BRASIL FILIAL I",
+   "endereco": "SHC/AOS AREA ESPECIAL 4/5 CL BLOCO B LOJA 40 50 55 E 60",
+   "ra": "Sudoeste/Octogonal",
+   "cep": "70660655",
+   "telefone": "(61) 3456-9520",
+   "lat": -15.809728,
+   "lng": -47.943224
+  },
+  {
+   "cnpj": "00372383000471",
+   "nome": "DROGARIA BRASIL FILIAL II",
+   "endereco": "SHC/SW CLSW 300-B BLOCO 01 LOJAS 26, 27 E 28 TERREO 1 PAVIMENTO",
+   "ra": "Sudoeste/Octogonal",
+   "cep": "70673073",
+   "telefone": "(61) 3343-0249",
+   "lat": -15.793494,
+   "lng": -47.917493
+  },
+  {
+   "cnpj": "00447821001061",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "CLSW 103 BLOCO B LOJA 22/24/26/52 E 54 TERREO",
+   "ra": "Sudoeste/Octogonal",
+   "cep": "70670522",
+   "telefone": null,
+   "lat": -15.801457,
+   "lng": -47.925514
+  },
+  {
+   "cnpj": "00447821001495",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHC/AOS EA 02/08 LOTE 05 LOJA 156 A TORRE B",
+   "ra": "Sudoeste/Octogonal",
+   "cep": "70660900",
+   "telefone": "(61) 3254-5111",
+   "lat": -15.803687,
+   "lng": -47.940512
+  },
+  {
+   "cnpj": "00447821010052",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHC/SW CLSW 102 BLOCO C LOJAS 24,26,48,50 E 52 TERREO",
+   "ra": "Sudoeste/Octogonal",
+   "cep": "70670513",
+   "telefone": null,
+   "lat": -15.800258,
+   "lng": -47.923433
+  },
+  {
+   "cnpj": "00447821001304",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "SHC/SW CLSW 104 BLOCO C LOJAS 20 22 24 26 52 E 72 74 TERREO",
+   "ra": "Sudoeste/Octogonal",
+   "cep": "70670533",
+   "telefone": null,
+   "lat": -15.80339,
+   "lng": -47.928872
+  },
+  {
+   "cnpj": "61585865039015",
+   "nome": "DROGASIL",
+   "endereco": "CLSW 302 BLOCO B LOJA 16 TERREO E",
+   "ra": "Sudoeste/Octogonal",
+   "cep": "70673612",
+   "telefone": "(61) 3344-7880",
+   "lat": -15.799143,
+   "lng": -47.923243
+  },
+  {
+   "cnpj": "61585865033912",
+   "nome": "DROGASIL",
+   "endereco": "SHC/SW CLSW 104 BL C LOJA 30,32,34 TERREO",
+   "ra": "Sudoeste/Octogonal",
+   "cep": "70670533",
+   "telefone": "(61) 3343-0402",
+   "lat": -15.80339,
+   "lng": -47.928872
+  },
+  {
+   "cnpj": "06626253064044",
+   "nome": "FARMÁCIA PAGUE MENOS",
+   "endereco": "SHCSW CLSW 304 BL B EDIF OASIS OFFICE CENTER LOJA 22 24 40 42",
+   "ra": "Sudoeste/Octogonal",
+   "cep": "70673632",
+   "telefone": null,
+   "lat": -15.80228,
+   "lng": -47.928697
+  },
+  {
+   "cnpj": "12163373000162",
+   "nome": "CRISTINA FARMA",
+   "endereco": "AVENIDA 2, QUADRA 17, LOTE 13 LOJA 01",
+   "ra": "São Sebastião",
+   "cep": "71694024",
+   "telefone": "(61) 3327-9827",
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "04493929000150",
+   "nome": "DROGARIA DA ECONOMIA SÃO SEBASTIAO",
+   "endereco": "RUA DA GAMELEIRA 600 LOJA 03",
+   "ra": "São Sebastião",
+   "cep": "71691084",
+   "telefone": "(61) 3254-8065",
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "07331331000153",
+   "nome": "DROGARIA EDILFARMA",
+   "endereco": "AVENIDA COMERCIAL 1471 LOJA 03",
+   "ra": "São Sebastião",
+   "cep": "71691082",
+   "telefone": "(61) 3339-2020",
+   "lat": -15.9027,
+   "lng": -47.771814
+  },
+  {
+   "cnpj": "00447821009631",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "AVENIDA CENTRAL LOTE 451",
+   "ra": "São Sebastião",
+   "cep": "71693165",
+   "telefone": null,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "00447821004320",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "AVENIDA COMERCIAL LOTE 2181 E 2171 LOJA 1",
+   "ra": "São Sebastião",
+   "cep": "71691083",
+   "telefone": null,
+   "lat": -15.904355,
+   "lng": -47.772201
+  },
+  {
+   "cnpj": "07628809000101",
+   "nome": "DROGARIA SAÚDE",
+   "endereco": "AVENIDA CENTRAL 581 LOJA 01",
+   "ra": "São Sebastião",
+   "cep": "71693165",
+   "telefone": "(61) 3335-4410",
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "14870212000134",
+   "nome": "NATALFARMA",
+   "endereco": "QUADRA 1, LOTE 99",
+   "ra": "São Sebastião",
+   "cep": "71693001",
+   "telefone": null,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "04620919000139",
+   "nome": "DROGA FORTE",
+   "endereco": "CNJ 1 PROJECAO B LOTE 8 E 9",
+   "ra": "Taguatinga",
+   "cep": "72140015",
+   "telefone": "(61) 3475-6419",
+   "lat": -15.811345,
+   "lng": -48.08406
+  },
+  {
+   "cnpj": "05489488000186",
+   "nome": "DROGA META",
+   "endereco": "QSB 7 LOTE 02 LOJA 04 E 05",
+   "ra": "Taguatinga",
+   "cep": "72015570",
+   "telefone": "(61) 3351-2374",
+   "lat": -15.83881,
+   "lng": -48.056804
+  },
+  {
+   "cnpj": "01276256000431",
+   "nome": "DROGAFUJI",
+   "endereco": "CNA 2 LOTE 11 LOJA 02 E SUBSOLO",
+   "ra": "Taguatinga",
+   "cep": "72110025",
+   "telefone": null,
+   "lat": -15.827764,
+   "lng": -48.057146
+  },
+  {
+   "cnpj": "01276256000199",
+   "nome": "DROGAFUJI",
+   "endereco": "CSB 2 LOTE 05 LOJA 01",
+   "ra": "Taguatinga",
+   "cep": "72015525",
+   "telefone": null,
+   "lat": -15.836198,
+   "lng": -48.056748
+  },
+  {
+   "cnpj": "08979790000100",
+   "nome": "DROGARIA ALCANCE",
+   "endereco": "QNG 11 LOTE 41 LOJA 01",
+   "ra": "Taguatinga",
+   "cep": "72130110",
+   "telefone": "(61) 3356-8191",
+   "lat": -15.800675,
+   "lng": -48.062742
+  },
+  {
+   "cnpj": "07304319000150",
+   "nome": "DROGARIA MENOR PREÇO",
+   "endereco": "QNJ 26 LOTE 01 LOJA 01",
+   "ra": "Taguatinga",
+   "cep": "72140260",
+   "telefone": "(61) 3475-2470",
+   "lat": -15.817263,
+   "lng": -48.082733
+  },
+  {
+   "cnpj": "00570432000138",
+   "nome": "DROGARIA NOVO MUNDO",
+   "endereco": "EQNM 36/38 BLOCO A LOJA 06",
+   "ra": "Taguatinga",
+   "cep": "72145511",
+   "telefone": "(61) 3581-6763",
+   "lat": -15.802747,
+   "lng": -48.099048
+  },
+  {
+   "cnpj": "24907925000421",
+   "nome": "DROGARIA PRO VIDA",
+   "endereco": "C 08 LT 01 LJ 02A",
+   "ra": "Taguatinga",
+   "cep": "72010080",
+   "telefone": null,
+   "lat": -15.833917,
+   "lng": -48.055968
+  },
+  {
+   "cnpj": "00447821000766",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "C 12 BLOCO J LOTE 04 E 10 LOJA 01 SOBRELOJA",
+   "ra": "Taguatinga",
+   "cep": "72010120",
+   "telefone": "(61) 3213-5469",
+   "lat": -15.834696,
+   "lng": -48.056933
+  },
+  {
+   "cnpj": "00447821001142",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "H NORTE AREA ESPECIAL UNIDADE 41 PAC",
+   "ra": "Taguatinga",
+   "cep": "72130613",
+   "telefone": null,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "61412110042826",
+   "nome": "DROGARIA SÃO PAULO",
+   "endereco": "CNC 3 12 LOTE 13 E 14",
+   "ra": "Taguatinga",
+   "cep": "72115535",
+   "telefone": null,
+   "lat": -15.822446,
+   "lng": -48.064983
+  },
+  {
+   "cnpj": "61585865044019",
+   "nome": "DROGASIL",
+   "endereco": "C 08 LOTE 06 LOJA 01",
+   "ra": "Taguatinga",
+   "cep": "72010080",
+   "telefone": null,
+   "lat": -15.833917,
+   "lng": -48.055968
+  },
+  {
+   "cnpj": "61585865032606",
+   "nome": "DROGASIL",
+   "endereco": "CSB 6 LT 01/02 LOJA 05",
+   "ra": "Taguatinga",
+   "cep": "72015565",
+   "telefone": null,
+   "lat": -15.83912,
+   "lng": -48.053542
+  },
+  {
+   "cnpj": "61585865033408",
+   "nome": "DROGASIL",
+   "endereco": "QS 1 RUA 210 LOTE 40 SALAO 1001,1002,1003",
+   "ra": "Taguatinga",
+   "cep": "71950770",
+   "telefone": null,
+   "lat": -15.841421,
+   "lng": -48.044071
+  },
+  {
+   "cnpj": "10912735000145",
+   "nome": "FARMÁCIAS DESCONTÃO",
+   "endereco": "QSB 9 LOTE 39 LOJA 01/02",
+   "ra": "Taguatinga",
+   "cep": "72015590",
+   "telefone": null,
+   "lat": -15.839606,
+   "lng": -48.055835
+  },
+  {
+   "cnpj": "07234105000154",
+   "nome": "FARMÁCIAS DESCONTÃO",
+   "endereco": "QSC 19 CONJUNTO G CHACARA 26 LOJA 01",
+   "ra": "Taguatinga",
+   "cep": "72016190",
+   "telefone": null,
+   "lat": -15.842224,
+   "lng": -48.057856
+  },
+  {
+   "cnpj": "00551689000142",
+   "nome": "PHARMAGRAN DRUGSTORE",
+   "endereco": "EQNL 10/12 BLOCO B LOJAS 04/05",
+   "ra": "Taguatinga",
+   "cep": "72155522",
+   "telefone": "(61) 3336-0580",
+   "lat": -15.820837,
+   "lng": -48.080816
+  },
+  {
+   "cnpj": "61585865042156",
+   "nome": "RAIA DROGASIL",
+   "endereco": "CNC 03 LOTE 18 LOJA 01",
+   "ra": "Taguatinga",
+   "cep": "72115535",
+   "telefone": null,
+   "lat": -15.822548,
+   "lng": -48.065292
+  },
+  {
+   "cnpj": "02699690000144",
+   "nome": "FARMANOSSA",
+   "endereco": "QUADRA 4 CONJUNTO A LOTE 7",
+   "ra": "Varjão",
+   "cep": "71555103",
+   "telefone": "(61) 3468-3755",
+   "lat": -15.711502,
+   "lng": -47.876231
+  },
+  {
+   "cnpj": "13472805000180",
+   "nome": "FARMANOSSA",
+   "endereco": "QUADRA 9 CONJUNTO B 02 LOTE 41 LOJA 02",
+   "ra": "Varjão",
+   "cep": "71555346",
+   "telefone": "(61) 3369-0152",
+   "lat": -15.707691,
+   "lng": -47.880827
+  },
+  {
+   "cnpj": "10798357000110",
+   "nome": "DROGAMAIA",
+   "endereco": "RUA 5 CHACARA 232 LOTE 26/28 LOJA 02",
+   "ra": "Vicente Pires",
+   "cep": "72006125",
+   "telefone": "(61) 3397-6369",
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "13008466000185",
+   "nome": "DROGARIA MESSIAS",
+   "endereco": "RUA 12 CHACARA 312A, LOTE 01 LOJA 01",
+   "ra": "Vicente Pires",
+   "cep": "72007725",
+   "telefone": null,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "00447821006535",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "RUA 12 CHACARA 129A CONJUNTO A 18",
+   "ra": "Vicente Pires",
+   "cep": "72007750",
+   "telefone": null,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "00447821003862",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "RUA 4A CHACARA 01 LOTE 1/2 LOJA 01",
+   "ra": "Vicente Pires",
+   "cep": "72006200",
+   "telefone": null,
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "01276256002566",
+   "nome": "DROGAFUJI",
+   "endereco": "AVENIDA PAU BRASIL LOTE 10 LOJA 01 E 37",
+   "ra": "Águas Claras",
+   "cep": "71926000",
+   "telefone": null,
+   "lat": -15.840563,
+   "lng": -48.027234
+  },
+  {
+   "cnpj": "01276256000601",
+   "nome": "DROGAFUJI",
+   "endereco": "RUA ALECRIM LOTE 15 LOJA 02 E 03",
+   "ra": "Águas Claras",
+   "cep": "71909360",
+   "telefone": null,
+   "lat": -15.838314,
+   "lng": -48.017338
+  },
+  {
+   "cnpj": "01276256002809",
+   "nome": "DROGAFUJI",
+   "endereco": "RUA COPAIBA LOTE 01 LOJA 89 E 90",
+   "ra": "Águas Claras",
+   "cep": "71919540",
+   "telefone": null,
+   "lat": -15.832545,
+   "lng": -48.040606
+  },
+  {
+   "cnpj": "01276256003457",
+   "nome": "DROGAFUJI",
+   "endereco": "RUA DAS PAINEIRAS LOTE 03 E RUA 30 NORTE LOTE 04 LOJA 13",
+   "ra": "Águas Claras",
+   "cep": "71918000",
+   "telefone": "(61) 3204-0109",
+   "lat": -15.837185,
+   "lng": -48.032604
+  },
+  {
+   "cnpj": "09033940000151",
+   "nome": "DROGARIA PHD",
+   "endereco": "QS 08, AVENIDA AGUAS CLARAS, LOTE C62/63 LOJA 01",
+   "ra": "Águas Claras",
+   "cep": "71974000",
+   "telefone": "(61) 3354-1697",
+   "lat": null,
+   "lng": null
+  },
+  {
+   "cnpj": "00447821005725",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "AVENIDA DAS ARAUCARIAS LOTE 1665 LOJA 03, 04 TERREO",
+   "ra": "Águas Claras",
+   "cep": "71936250",
+   "telefone": "(61) 3436-4011",
+   "lat": -15.841055,
+   "lng": -48.021771
+  },
+  {
+   "cnpj": "00447821006101",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "AVENIDA DAS ARAUCARIAS LT 1605 LOJA 02",
+   "ra": "Águas Claras",
+   "cep": "71936250",
+   "telefone": null,
+   "lat": -15.840696,
+   "lng": -48.021376
+  },
+  {
+   "cnpj": "00447821006292",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "AVENIDA DAS ARAUCARIAS, LOTE 1325 LOJA 10-11 E 12",
+   "ra": "Águas Claras",
+   "cep": "71936250",
+   "telefone": null,
+   "lat": -15.8396,
+   "lng": -48.018844
+  },
+  {
+   "cnpj": "00447821005997",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "AVENIDA DAS CASTANHEIRAS LOTE 1060 LOJA 4 5 E 6",
+   "ra": "Águas Claras",
+   "cep": "71900100",
+   "telefone": null,
+   "lat": -15.834481,
+   "lng": -48.016981
+  },
+  {
+   "cnpj": "00447821010729",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "AVENIDA JACARANDA, LOTE 16 LOJA 106",
+   "ra": "Águas Claras",
+   "cep": "71927540",
+   "telefone": null,
+   "lat": -15.846477,
+   "lng": -48.031041
+  },
+  {
+   "cnpj": "00447821003781",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "AVENIDA PAU BRASIL LOTE 13 LOJA 9 E 10",
+   "ra": "Águas Claras",
+   "cep": "71926000",
+   "telefone": null,
+   "lat": -15.842029,
+   "lng": -48.028278
+  },
+  {
+   "cnpj": "00447821007698",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "AVENIDA SIBIPIRUNA LOTE 06 LOJA 04/05",
+   "ra": "Águas Claras",
+   "cep": "71928720",
+   "telefone": null,
+   "lat": -15.841907,
+   "lng": -48.031495
+  },
+  {
+   "cnpj": "00447821006020",
+   "nome": "DROGARIA ROSÁRIO",
+   "endereco": "RUA 36 NORTE LOTE 05 BLOCO 10 LOJAS 41, 42, E 43 TERREO",
+   "ra": "Águas Claras",
+   "cep": "71919180",
+   "telefone": null,
+   "lat": -15.833282,
+   "lng": -48.03703
+  },
+  {
+   "cnpj": "61412110058404",
+   "nome": "DROGARIAS PACHECO",
+   "endereco": "AVENIDA CASTANHEIRAS LOTES 1310 E 1370 LOJA 15 E 16",
+   "ra": "Águas Claras",
+   "cep": "71900100",
+   "telefone": null,
+   "lat": -15.835389,
+   "lng": -48.019073
+  },
+  {
+   "cnpj": "61412110058315",
+   "nome": "DROGARIAS PACHECO",
+   "endereco": "AVENIDA DAS ARAUCARIAS LOTE 1325 LOJA 08 E 09 EDIF REAL QUALITY",
+   "ra": "Águas Claras",
+   "cep": "71936250",
+   "telefone": null,
+   "lat": -15.8396,
+   "lng": -48.018844
+  },
+  {
+   "cnpj": "61585865039104",
+   "nome": "DROGASIL",
+   "endereco": "RUA PITANGUEIRAS LOTE 01, RUA ALECRIM LOTE 02 LOJA 11 E 12 TERREO",
+   "ra": "Águas Claras",
+   "cep": "71938540",
+   "telefone": null,
+   "lat": -15.835394,
+   "lng": -48.0174
+  }
+ ]
+}
