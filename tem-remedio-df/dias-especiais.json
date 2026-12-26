@@ -1,0 +1,50 @@
+{
+ "versao": 1,
+ "atualizadoEm": "2026-12-24T12:00:00",
+ "dias": [
+  {
+   "dia": "2026-12-24",
+   "ubs": "ate",
+   "hora": "14:00",
+   "motivo": null,
+   "nome": "véspera de Natal",
+   "fonte": "https://www.saude.df.gov.br/w/confira-o-funcionamento-dos-servicos-da-saude-no-natal-e-no-ano-novo"
+  },
+  {
+   "dia": "2026-12-26",
+   "ubs": "fechadas",
+   "motivo": null,
+   "nome": null,
+   "fonte": "https://www.saude.df.gov.br/w/confira-o-funcionamento-dos-servicos-da-saude-no-natal-e-no-ano-novo"
+  },
+  {
+   "dia": "2026-12-31",
+   "ubs": "ate",
+   "hora": "14:00",
+   "motivo": null,
+   "nome": "véspera de Ano-Novo",
+   "fonte": "https://www.saude.df.gov.br/w/confira-o-funcionamento-dos-servicos-da-saude-no-natal-e-no-ano-novo"
+  },
+  {
+   "dia": "2027-01-02",
+   "ubs": "fechadas",
+   "motivo": null,
+   "nome": null,
+   "fonte": "https://www.saude.df.gov.br/w/confira-o-funcionamento-dos-servicos-da-saude-no-natal-e-no-ano-novo"
+  },
+  {
+   "dia": "2027-01-05",
+   "ubs": "a_confirmar",
+   "motivo": "ponto_facultativo",
+   "nome": "cerimônias de posse",
+   "fonte": "https://www.agenciabrasilia.df.gov.br/w/governadora-celina-leao-determina-ponto-facultativo-nos-dias-5-e-6-de-janeiro-durante-cerimonias-de-posse"
+  },
+  {
+   "dia": "2027-01-06",
+   "ubs": "a_confirmar",
+   "motivo": "ponto_facultativo",
+   "nome": "cerimônias de posse",
+   "fonte": "https://www.agenciabrasilia.df.gov.br/w/governadora-celina-leao-determina-ponto-facultativo-nos-dias-5-e-6-de-janeiro-durante-cerimonias-de-posse"
+  }
+ ]
+}
