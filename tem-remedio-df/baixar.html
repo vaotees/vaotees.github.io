@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baixar o app · Tem Remédio DF</title>
+<meta name="description" content="Baixe o Tem Remédio DF para Android ou use pelo navegador do iPhone.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://vaotees.github.io/tem-remedio-df/baixar.html">
+<meta property="og:title" content="Tem Remédio DF: baixar o app">
+<meta property="og:description" content="Veja em qual UBS do DF tem o seu remédio hoje, antes de sair de casa. Para Android, ou pelo navegador no iPhone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  /* Cores do app (apps/mobile/src/tema/cores.ts), as mesmas da página de privacidade. */
+  :root {
+    --fundo: #F2F5F9;
+    --cartao: #FFFFFF;
+    --texto: #0E1B2B;
+    --secundario: #44536A;
+    --primaria: #0B5FA5;
+    --sobre-primaria: #FFFFFF;
+    --borda: #D5DEE8;
+    --faixa: linear-gradient(135deg, #0A2E57, #0B5FA5 60%, #0A6382);
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fundo: #0F1115;
+      --cartao: #1A1E25;
+      --texto: #EEF3F8;
+      --secundario: #B4C0CE;
+      --primaria: #6CB4F5;
+      --sobre-primaria: #0E1B2B;
+      --borda: #2C3440;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--fundo);
+    color: var(--texto);
+    font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+    font-size: 20px;
+    line-height: 1.55;
+  }
+  header {
+    background: var(--faixa);
+    color: #FFFFFF;
+    padding: 40px 16px 72px;
+  }
+  header > div, main { max-width: 720px; margin: 0 auto; }
+  header p { margin: 4px 0 0; color: #D6E6F5; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 0; font-weight: 800; }
+  main { padding: 0 16px 48px; margin-top: -48px; }
+  section {
+    background: var(--cartao);
+    border: 1px solid var(--borda);
+    border-radius: 20px;
+    padding: 20px 22px;
+    margin-bottom: 16px;
+  }
+  h2 { font-size: 24px; margin: 0 0 8px; font-weight: 800; }
+  p, li { margin: 8px 0; }
+  ol { padding-left: 28px; margin: 8px 0; }
+  a { color: var(--primaria); font-weight: 700; }
+  .secundario { color: var(--secundario); }
+  strong { font-weight: 800; }
+  /* Botão grande, em cápsula, como no app (alvo de toque de 56 ou mais). */
+  a.botao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60px;
+    padding: 12px 24px;
+    margin: 16px 0 8px;
+    border-radius: 999px;
+    background: var(--primaria);
+    color: var(--sobre-primaria);
+    font-size: 22px;
+    font-weight: 800;
+    text-align: center;
+    text-decoration: none;
+  }
+  a.botao.contorno {
+    background: transparent;
+    color: var(--primaria);
+    border: 2px solid var(--primaria);
+  }
+  [hidden] { display: none !important; }
+  .aviso {
+    background: var(--fundo);
+    border-radius: 14px;
+    padding: 12px 16px;
+    margin: 16px 0 8px;
+  }
+  ul.recursos { list-style: none; padding: 0; margin: 8px 0; }
+  ul.recursos li { padding-left: 32px; position: relative; }
+  ul.recursos li::before {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 0.55em;
+    width: 12px;
+    height: 12px;
+    border-radius: 999px;
+    background: var(--primaria);
+  }
+  /* O QR code só faz sentido no computador (ou na TV): no celular, a página já está aberta. */
+  .computador { display: none; }
+  @media (min-width: 760px) {
+    .computador { display: flex; gap: 24px; align-items: center; }
+    .computador img {
+      width: 200px;
+      height: 200px;
+      flex-shrink: 0;
+      border-radius: 12px;
+      border: 1px solid var(--borda);
+    }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Baixar o app</h1>
+    <p>Tem Remédio DF · veja se tem o seu remédio antes de sair de casa</p>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>No Android</h2>
+    <!-- O nome do arquivo é sempre o mesmo: "latest" leva à versão mais nova (ver docs/VERSAO-NOVA.md). -->
+    <a id="baixar-android" class="botao" href="https://github.com/vaotees/vaotees.github.io/releases/latest/download/tem-remedio-df.apk">Baixar o app para Android</a>
+    <p id="arquivo" class="secundario">O arquivo é grande: se puder, use o Wi-Fi.</p>
+    <div id="sem-apk" class="aviso" hidden>
+      <p><strong>A versão para Android ainda não está aqui.</strong> Enquanto isso, use o app pelo navegador do celular: é o mesmo app, sem instalar nada.</p>
+      <a class="botao contorno" href="app/">Abrir o app no navegador</a>
+    </div>
+    <p>Funciona no Android 7 ou mais novo.</p>
+    <p><strong>Já tem o app?</strong> Instale por cima. Seus remédios guardados e suas escolhas continuam no celular.</p>
+  </section>
+
+  <section class="computador" aria-labelledby="titulo-computador">
+    <img src="qr-baixar.svg" alt="QR code que abre esta página no celular">
+    <div>
+      <h2 id="titulo-computador">Está no computador?</h2>
+      <p>Aponte a câmera do celular para o código ao lado. Ele abre esta página no celular, e é só tocar em <strong>Baixar o app para Android</strong>.</p>
+      <p class="secundario">Ou mande o endereço pelo WhatsApp: vaotees.github.io/tem-remedio-df/baixar.html</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Como instalar</h2>
+    <ol>
+      <li>Toque em <strong>Baixar o app para Android</strong> e espere terminar.</li>
+      <li>Toque em <strong>Abrir</strong> no aviso do download, ou abra o arquivo <strong>tem-remedio-df.apk</strong> em Downloads.</li>
+      <li>Se o celular pedir, permita instalar apps vindos do navegador e volte.</li>
+      <li>Toque em <strong>Instalar</strong> (ou <strong>Atualizar</strong>).</li>
+    </ol>
+    <p class="secundario">O celular pode avisar que o app não veio da Play Store. É porque o Tem Remédio DF ainda não está na loja.</p>
+  </section>
+
+  <section>
+    <h2>O que o app faz</h2>
+    <ul class="recursos">
+      <li>Mostra em qual farmácia de UBS do DF tem o seu remédio hoje. Vale o nome da caixa: Glifage leva à metformina.</li>
+      <li>Diz como chegar, o telefone para ligar antes e o horário de cada posto.</li>
+      <li>Mostra o que sai de graça no Farmácia Popular, por doença, e as farmácias credenciadas perto de você.</li>
+      <li>Guarda a sua lista em Meus remédios, e a de quem você cuida, com o que tem hoje em cada uma.</li>
+      <li>Tem o Painel do DF: o estoque de cada Região de Saúde e o que falta em toda a rede.</li>
+      <li>Letra grande e cores do seu jeito, no Perfil. Sem senha e sem cadastro para usar.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>No iPhone</h2>
+    <p>Use pelo navegador: é o mesmo app, sem instalar nada.</p>
+    <a class="botao contorno" href="app/">Abrir o app no navegador</a>
+    <p class="secundario">Para ter o ícone na tela: no Safari, toque em Compartilhar e depois em “Adicionar à Tela de Início”.</p>
+  </section>
+
+  <section>
+    <h2>Sobre</h2>
+    <p>O Tem Remédio DF não é um app do governo. Ele mostra os dados públicos de estoque das farmácias das UBSs, da Secretaria de Saúde do DF, e a lista do Farmácia Popular, do Ministério da Saúde.</p>
+    <p><a href="privacidade.html">Política de privacidade</a></p>
+  </section>
+</main>
+<script>
+  // Versão, tamanho e data do APK, lidos da Release mais nova do repositório do site (a mesma do botão).
+  // Sem Release (404) ou sem o arquivo, o botão sai e fica o navegador. Sem internet, com o limite da API
+  // ou fora do ar, nada muda: o botão continua. Só números e datas vão para a página (textContent).
+  (async () => {
+    const semApk = () => {
+      document.getElementById("baixar-android").hidden = true;
+      document.getElementById("arquivo").hidden = true;
+      document.getElementById("sem-apk").hidden = false;
+    };
+    try {
+      const controle = new AbortController();
+      const prazo = setTimeout(() => controle.abort(), 10000);
+      const resposta = await fetch("https://api.github.com/repos/vaotees/vaotees.github.io/releases/latest", {
+        headers: { Accept: "application/vnd.github+json" },
+        signal: controle.signal,
+      });
+      clearTimeout(prazo);
+      if (resposta.status === 404) return semApk();
+      if (!resposta.ok) return;
+      const release = await resposta.json();
+      const apk = Array.isArray(release.assets) ? release.assets.find((a) => a && a.name === "tem-remedio-df.apk") : null;
+      if (!apk) return semApk();
+      const partes = [];
+      const versao = /v(\d{1,4}\.\d{1,4}\.\d{1,4})$/.exec(String(release.tag_name || ""));
+      if (versao) partes.push(`Versão ${versao[1]}`);
+      if (Number.isFinite(apk.size) && apk.size > 0) partes.push(`${Math.max(1, Math.round(apk.size / 1e6))} MB`);
+      const data = new Date(release.published_at);
+      if (!Number.isNaN(data.getTime())) {
+        const dia = new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "2-digit", year: "numeric", timeZone: "America/Sao_Paulo" });
+        partes.push(`de ${dia.format(data)}`);
+      }
+      if (partes.length > 0) document.getElementById("arquivo").textContent = `${partes.join(" · ")}. Se puder, use o Wi-Fi.`;
+    } catch {
+      // Sem internet ou demorou: fica o texto de antes.
+    }
+  })();
+</script>
+</body>
+</html>

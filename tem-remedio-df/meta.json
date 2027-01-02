@@ -1,0 +1,15 @@
+{
+  "versaoSchema": 1,
+  "atualizadoEm": "2027-01-02T12:15:51",
+  "geradoEm": "2027-01-02T16:21:05.291Z",
+  "fonte": "SES-DF (InfoSaúde), CNES e CMED/Anvisa",
+  "arquivo": "snapshot.json",
+  "sha256": "7655ac4c17415de7dba022f19763cde96141a0db1b958a9bc67aaedb03d7bb3c",
+  "bytes": 490478,
+  "contagens": {
+    "ubs": 153,
+    "produtos": 204,
+    "estoque": 18279,
+    "marcas": 1045
+  }
+}
